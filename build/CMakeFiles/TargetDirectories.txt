@@ -1,0 +1,10 @@
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/GENERATED_CONFIG_TARGET.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/GENERATED_SDK_TARGET.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/LE1_Safetytst_demo.elf.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/genbin.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/genhex.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/gens19.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/genlist.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/Ozone.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/edit_cache.dir
+C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build/CMakeFiles/rebuild_cache.dir
