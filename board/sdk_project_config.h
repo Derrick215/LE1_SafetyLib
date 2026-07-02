@@ -21,6 +21,7 @@
 #include "crc_config.h"
 #include "wdg_config.h"
 #include "flash_config.h"
+#include "clktst_config.h"
 
 
 #endif

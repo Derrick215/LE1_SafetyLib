@@ -5,6 +5,7 @@ cmake_minimum_required(VERSION 3.16)
 set(sources
     ${PROJ_DIR}/board/clock_config.c
     ${PROJ_DIR}/board/pin_mux.c
+    ${PROJ_DIR}/board/clktst_config.c
     ${PROJ_DIR}/board/RamInit0.S
     ${PROJ_DIR}/board/RamInit1.c
     ${PROJ_DIR}/board/RamInit2.c
@@ -19,6 +20,8 @@ set(sources
 )
 set(includes
     ${PROJ_DIR}/board
+    ${PROJ_DIR}/middleware/SafLib/inc/clktst
+    ${PROJ_DIR}/middleware/SafLib/inc/stktst
 )
 set(priIncludes
 )

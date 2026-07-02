@@ -1283,7 +1283,7 @@
 				}
 			],
 			"type" : "UNINITIALIZED",
-			"value" : "c:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/cmake/gcc.cmake"
+			"value" : "../cmake/gcc.cmake"
 		},
 		{
 			"name" : "CMAKE_VERBOSE_MAKEFILE",

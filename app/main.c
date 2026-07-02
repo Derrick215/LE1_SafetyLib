@@ -48,6 +48,8 @@ void Safety_Init(void)
 {
     /* Initialize stack overflow detection. */
     StkTst_Init(NULL);
+    /* Initialize clock test. */
+    ClkTst_Init(NULL);
 }
 /* USER CODE END 0 */
 
@@ -59,10 +61,13 @@ void Safety_Init(void)
 int main(void)
 {
     /* USER CODE BEGIN 1 */
+    Safety_Init();
+    /* Run clock test. */
+    ClkTst_RunTest();
     /* USER CODE END 1 */ 
     Board_Init();
     /* USER CODE BEGIN 2 */
-    Safety_Init();
+    
     
     /* Inject stack fault and verify detection. */
     DEV_ASSERT(StkTst_InjectFault() == true);
