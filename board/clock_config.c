@@ -14,7 +14,43 @@
 
 /*! @brief peripheral clock PeripheralClockConfig */
 
-peripheral_clock_config_t clock_config0PeripheralClockConfig[0] = {
+peripheral_clock_config_t clock_config0PeripheralClockConfig[6] = {
+    {
+        .clkName = GPIO_CLK,
+        .clkGate = true,
+        .divider = DIV_BY_1,
+        .clkSrc = CLK_SRC_FIRC,
+    },
+    {
+        .clkName = EFM_CLK,
+        .clkGate = true,
+        .divider = DIV_BY_1,
+        .clkSrc = CLK_SRC_DISABLED,
+    },
+    {
+        .clkName = CRC_CLK,
+        .clkGate = true,
+        .divider = DIV_BY_1,
+        .clkSrc = CLK_SRC_DISABLED,
+    },
+    {
+        .clkName = pTMR0_CLK,
+        .clkGate = true,
+        .divider = DIV_BY_4,
+        .clkSrc = CLK_SRC_FIRC,
+    },
+    {
+        .clkName = WDG0_CLK,
+        .clkGate = true,
+        .divider = DIV_BY_1,
+        .clkSrc = CLK_SRC_DISABLED,
+    },
+    {
+        .clkName = CMU0_CLK,
+        .clkGate = true,
+        .divider = DIV_BY_1,
+        .clkSrc = CLK_SRC_DISABLED,
+    },
 };
 
 const scu_config_t clock_config0ScuConfig = {
@@ -58,7 +94,7 @@ clock_manager_user_config_t clock_config0ClockManager = {
     .ipcConfig =
         {
             .peripheralClocks = clock_config0PeripheralClockConfig,
-            .count = 0,
+            .count = 6,
         },
 };
 

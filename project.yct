@@ -113,16 +113,16 @@
         "successLabel": "0"
       },
       {
-        "funcName": "DefaultISR      ",
-        "value": "DefaultISR      ();",
-        "id": "9122d1e1-0b99-41bb-a144-f20aa18f4d2c",
+        "funcName": "PINS_DRV_Init   ",
+        "value": "PINS_DRV_Init(NUM_OF_CONFIGURED_PINS0,g_pin_mux_InitConfigArr0);",
+        "id": "fc3d7eee-1afc-4e78-a36b-62e622b395a8",
         "errorHandler": false,
         "successLabel": "0"
       },
       {
-        "funcName": "PINS_DRV_Init   ",
-        "value": "PINS_DRV_Init(NUM_OF_CONFIGURED_PINS0,g_pin_mux_InitConfigArr0);",
-        "id": "fc3d7eee-1afc-4e78-a36b-62e622b395a8",
+        "funcName": "INT_SYS_ConfigInit",
+        "value": "INT_SYS_ConfigInit();",
+        "id": "4e99d733-39c5-43e4-ad5e-d142dc06ea8a",
         "errorHandler": false,
         "successLabel": "0"
       }
@@ -314,7 +314,7 @@
               "periClocks": [
                 {
                   "name": "DMA_CLK",
-                  "gate": false,
+                  "gate": true,
                   "busSrc": 0,
                   "periSrc": 0,
                   "userCtrl": false,
@@ -342,10 +342,10 @@
                 },
                 {
                   "name": "GPIO_CLK",
-                  "gate": false,
+                  "gate": true,
                   "busSrc": 0,
-                  "periSrc": 0,
-                  "userCtrl": false,
+                  "periSrc": 1,
+                  "userCtrl": true,
                   "busClock": [
                     "CORE_CLK"
                   ],
@@ -380,7 +380,7 @@
                   "gate": true,
                   "busSrc": 0,
                   "periSrc": 0,
-                  "userCtrl": false,
+                  "userCtrl": true,
                   "busClock": [
                     "SLOW_BUS_CLK"
                   ],
@@ -447,10 +447,10 @@
                 },
                 {
                   "name": "CRC_CLK",
-                  "gate": false,
+                  "gate": true,
                   "busSrc": 0,
                   "periSrc": 0,
-                  "userCtrl": false,
+                  "userCtrl": true,
                   "busClock": [
                     "CORE_CLK"
                   ],
@@ -461,10 +461,10 @@
                 },
                 {
                   "name": "pTMR0_CLK",
-                  "gate": false,
+                  "gate": true,
                   "busSrc": 0,
-                  "periSrc": 0,
-                  "userCtrl": false,
+                  "periSrc": 1,
+                  "userCtrl": true,
                   "busClock": [
                     "FAST_BUS_CLK"
                   ],
@@ -476,7 +476,7 @@
                     "CLK_SRC_LPO"
                   ],
                   "maxFreq": 12,
-                  "div": 0,
+                  "div": 3,
                   "userCtrl_disabled": false,
                   "gate_disabled": false
                 },
@@ -639,7 +639,7 @@
                   "gate": true,
                   "busSrc": 0,
                   "periSrc": 0,
-                  "userCtrl": false,
+                  "userCtrl": true,
                   "busClock": [
                     "SLOW_BUS_CLK"
                   ],
@@ -779,7 +779,7 @@
                   "gate": true,
                   "busSrc": 0,
                   "periSrc": 0,
-                  "userCtrl": false,
+                  "userCtrl": true,
                   "busClock": [
                     "SLOW_BUS_CLK"
                   ],
@@ -821,7 +821,7 @@
           }
         ]
       },
-      "updateTime": 1782896374625,
+      "updateTime": 1782899238258,
       "lock": false,
       "type": "driver"
     },

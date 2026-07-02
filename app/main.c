@@ -16,6 +16,7 @@
 /* Includes ------------------------------------------------------------------*/
 /* Private includes ----------------------------------------------------------*/
 /* USER CODE BEGIN Includes */
+#include "main.h"
 /* USER CODE END Includes */
 
 /* Private typedef -----------------------------------------------------------*/
@@ -28,10 +29,12 @@
 
 /* Private macro -------------------------------------------------------------*/
 /* USER CODE BEGIN PM */
+uint32_t TickCnt = 0U;
 /* USER CODE END PM */
 
 /* Private variables ---------------------------------------------------------*/
 /* USER CODE BEGIN PV */
+status_t status = STATUS_SUCCESS;
 /* USER CODE END PV */
 
 /* Private function declare --------------------------------------------------*/
@@ -41,6 +44,11 @@ static void Board_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+void Safety_Init(void)
+{
+    /* Initialize stack overflow detection. */
+    StkTst_Init(NULL);
+}
 /* USER CODE END 0 */
 
 
@@ -54,6 +62,13 @@ int main(void)
     /* USER CODE END 1 */ 
     Board_Init();
     /* USER CODE BEGIN 2 */
+    Safety_Init();
+    
+    /* Inject stack fault and verify detection. */
+    DEV_ASSERT(StkTst_InjectFault() == true);
+    StkTst_MainFunction();
+    DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
+
     /* USER CODE END 2 */
 
     /* Infinite loop */
@@ -62,6 +77,14 @@ int main(void)
     {
         /* USER CODE END WHILE */
         /* USER CODE BEGIN 3 */
+        TickCnt++;
+        /* Periodically run stack overflow monitoring. */
+        if (0U == (TickCnt % 100U))
+        {
+            StkTst_MainFunction();
+            DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
+        }
+        
     }
     /* USER CODE END 3 */
 }
@@ -72,8 +95,8 @@ static void Board_Init(void)
     CLOCK_SYS_UpdateConfiguration(CLOCK_MANAGER_ACTIVE_INDEX,CLOCK_MANAGER_POLICY_AGREEMENT);
     CRC_DRV_Init(0,&crc_config0);
     pTMR_DRV_Init(0,&PTMR_Config);
-    DefaultISR();
     PINS_DRV_Init(NUM_OF_CONFIGURED_PINS0,g_pin_mux_InitConfigArr0);
+    INT_SYS_ConfigInit();
 }
 
 /* USER CODE BEGIN 4 */

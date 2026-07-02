@@ -19,6 +19,7 @@
                 "${PROJ_DIR}/platform/devices",
                 "${PROJ_DIR}/platform/devices/YTM32B1LE1/include",
                 "${PROJ_DIR}/platform/devices/YTM32B1LE1/startup",
+                "${PROJ_DIR}/middleware/SafLib/inc/stktst",
                 "${PROJ_DIR}/CMSIS/Core/Include",
                 "${PROJ_DIR}/rtos/osif"
             ],
@@ -29,7 +30,31 @@
             "cStandard": "c11",
             "cppStandard": "c++17",
             "compileCommands": [
-                "${workspaceFolder}/build/compile_commands.json"
+                "${workspaceFolder}/build/compile_commands.json",
+                "$",
+                "{",
+                "w",
+                "o",
+                "r",
+                "k",
+                "s",
+                "p",
+                "a",
+                "c",
+                "e",
+                "F",
+                "l",
+                "d",
+                "}",
+                "/",
+                "b",
+                "u",
+                "i",
+                "m",
+                "_",
+                "n",
+                ".",
+                "j"
             ],
             "browse": {
                 "path": [

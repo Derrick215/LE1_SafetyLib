@@ -34,8 +34,9 @@ if(dir_sources)
 endif()
 
 # USER CODE BEGIN add_executable
-# target_include_directories()
-# target_sources(${project_elf} PRIVATE ..)
+target_include_directories(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/inc/stktst)
+target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/stktst/StkTst.c)
+target_sources(${project_elf} PRIVATE ${PROJ_DIR}/board/stktst_config.c)
 # USER CODE END add_executable
 
 configcore(${project_elf} ${CMAKE_SOURCE_DIR})
