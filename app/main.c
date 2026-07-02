@@ -50,6 +50,10 @@ void Safety_Init(void)
     StkTst_Init(NULL);
     /* Initialize clock test. */
     ClkTst_Init(NULL);
+    /* Initialize CRC test. */
+    CrcTst_Init(NULL);
+    /* Initialize ECC test. */
+    // EccTst_Init(NULL);
 }
 /* USER CODE END 0 */
 
@@ -69,6 +73,9 @@ int main(void)
     /* USER CODE BEGIN 2 */
     
     
+    /* Run ECC test. */
+    // EccTst_RunTest();
+
     /* Inject stack fault and verify detection. */
     DEV_ASSERT(StkTst_InjectFault() == true);
     StkTst_MainFunction();
@@ -89,6 +96,8 @@ int main(void)
             StkTst_MainFunction();
             DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
         }
+        /* Run CRC background test. */
+        Mcal_TestCrc();
         
     }
     /* USER CODE END 3 */

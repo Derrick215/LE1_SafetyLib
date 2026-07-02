@@ -22,6 +22,10 @@
 #include "wdg_config.h"
 #include "flash_config.h"
 #include "clktst_config.h"
+#include "crctst_config.h"
+#include "crctst_define.h"
+#include "ecctst_config.h"
+#include "ecctst_config_define.h"
 
 
 #endif

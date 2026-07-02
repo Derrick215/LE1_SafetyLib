@@ -19,6 +19,8 @@ extern "C" {
 #include "sdk_project_config.h"
 #include "stktst_app.h"
 #include "clktst_app.h"
+#include "crctst_app.h"
+#include "ecctst_app.h"
 
 /*==================================================================================================
  *                              GLOBAL VARIABLE DECLARATIONS

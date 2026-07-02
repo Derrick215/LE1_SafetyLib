@@ -17,11 +17,16 @@ set(sources
     ${PROJ_DIR}/board/crc_config.c
     ${PROJ_DIR}/board/wdg_config.c
     ${PROJ_DIR}/board/flash_config.c
+    ${PROJ_DIR}/board/clktst_config.c
+    ${PROJ_DIR}/board/crctst_config.c
+    ${PROJ_DIR}/board/ecctst_config.c
 )
 set(includes
     ${PROJ_DIR}/board
     ${PROJ_DIR}/middleware/SafLib/inc/clktst
     ${PROJ_DIR}/middleware/SafLib/inc/stktst
+    ${PROJ_DIR}/middleware/SafLib/inc/crctst
+    ${PROJ_DIR}/middleware/SafLib/inc/ecctst
 )
 set(priIncludes
 )
