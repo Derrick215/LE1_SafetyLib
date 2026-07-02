@@ -1,0 +1,123 @@
+{
+	"configurations" : 
+	[
+		{
+			"directories" : 
+			[
+				{
+					"build" : ".",
+					"jsonFile" : "directory-.-Debug-d0094a50bb2071803777.json",
+					"minimumCMakeVersion" : 
+					{
+						"string" : "3.16"
+					},
+					"projectIndex" : 0,
+					"source" : ".",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"name" : "Debug",
+			"projects" : 
+			[
+				{
+					"directoryIndexes" : 
+					[
+						0
+					],
+					"name" : "LE1_Safetytst_demo",
+					"targetIndexes" : 
+					[
+						0,
+						1,
+						2,
+						3,
+						4,
+						5,
+						6,
+						7
+					]
+				}
+			],
+			"targets" : 
+			[
+				{
+					"directoryIndex" : 0,
+					"id" : "GENERATED_CONFIG_TARGET::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GENERATED_CONFIG_TARGET-Debug-ca3a19341196b364db69.json",
+					"name" : "GENERATED_CONFIG_TARGET",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "GENERATED_SDK_TARGET::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-GENERATED_SDK_TARGET-Debug-0c4776d2c4001f376eaf.json",
+					"name" : "GENERATED_SDK_TARGET",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "LE1_Safetytst_demo.elf::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-LE1_Safetytst_demo.elf-Debug-f2235a204e2d862766cc.json",
+					"name" : "LE1_Safetytst_demo.elf",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "Ozone::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-Ozone-Debug-7ea6ec26ef73b7a65e1c.json",
+					"name" : "Ozone",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "genbin::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-genbin-Debug-162f928ea7281b44edfd.json",
+					"name" : "genbin",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "genhex::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-genhex-Debug-e73f4b15d946b43add52.json",
+					"name" : "genhex",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "genlist::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-genlist-Debug-619f63be9e278757aa3c.json",
+					"name" : "genlist",
+					"projectIndex" : 0
+				},
+				{
+					"directoryIndex" : 0,
+					"id" : "gens19::@6890427a1f51a3e7e1df",
+					"jsonFile" : "target-gens19-Debug-9c56c668b0a5f7f0d524.json",
+					"name" : "gens19",
+					"projectIndex" : 0
+				}
+			]
+		}
+	],
+	"kind" : "codemodel",
+	"paths" : 
+	{
+		"build" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/build",
+		"source" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY"
+	},
+	"version" : 
+	{
+		"major" : 2,
+		"minor" : 5
+	}
+}

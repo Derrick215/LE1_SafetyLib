@@ -1,0 +1,31 @@
+/*
+ * Copyright 2020-2024 Yuntu Microelectronics co.,ltd
+ * All rights reserved.
+ *
+ * @file main.h
+ * @brief Main application header - includes all module headers and extern declarations
+ */
+
+#ifndef MAIN_H
+#define MAIN_H
+
+#ifdef __cplusplus
+extern "C" {
+#endif
+
+/*==================================================================================================
+ *                                        INCLUDE FILES
+==================================================================================================*/
+#include "sdk_project_config.h"
+#include "stktst_app.h"
+
+/*==================================================================================================
+ *                              GLOBAL VARIABLE DECLARATIONS
+==================================================================================================*/
+extern status_t status;
+
+#ifdef __cplusplus
+}
+#endif
+
+#endif /* MAIN_H */
