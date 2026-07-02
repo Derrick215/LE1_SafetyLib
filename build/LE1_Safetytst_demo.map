@@ -32,6 +32,8 @@ libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
                               (--whole-archive)
 libGENERATED_CONFIG_TARGET.a(ecctst_config.c.o)
                               (--whole-archive)
+libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+                              (--whole-archive)
 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
                               (--whole-archive)
 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
@@ -100,6 +102,15 @@ Discarded input sections
  .debug_frame   0x00000000       0x28 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/ecctst_app.c.o
  .ARM.attributes
                 0x00000000       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/ecctst_app.c.o
+ .text          0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .data          0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .bss           0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .text.FlsTst_BgndCallback
+                0x00000000       0x58 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .bss.FlsTst_BgndCount
+                0x00000000        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .bss.FlsTst_BgndErrCnt
+                0x00000000        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
  .text          0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
  .data          0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
  .bss           0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
@@ -249,6 +260,19 @@ Discarded input sections
  .debug_frame   0x00000000       0xb0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/ecctst/ecctst_ram.c.o
  .ARM.attributes
                 0x00000000       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/ecctst/ecctst_ram.c.o
+ .text          0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .data          0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .bss           0x00000000        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .text.FlsTst_DeInit
+                0x00000000       0x50 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .text.FlsTst_GetCurrentState
+                0x00000000        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .text.FlsTst_GetTestResultBgnd
+                0x00000000       0x10 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .text.FlsTst_GetTestSignatureBgnd
+                0x00000000       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .text.FlsTst_TestEcc
+                0x00000000       0x3c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
  .text          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
  .data          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
  .bss           0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
@@ -286,8 +310,6 @@ Discarded input sections
  .text          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
  .data          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
  .bss           0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
- .rodata.ptmr_channel_0
-                0x00000000        0xc libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
  .text          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
  .data          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
  .bss           0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
@@ -308,19 +330,6 @@ Discarded input sections
  .text          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
  .data          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
  .bss           0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .bss.flash_config0
-                0x00000000        0x8 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .bss.flash_config0_State
-                0x00000000       0x28 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .debug_info    0x00000000      0x265 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .debug_abbrev  0x00000000       0xba libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .debug_aranges
-                0x00000000       0x18 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .debug_line    0x00000000      0x1eb libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .debug_str     0x00000000      0x33a libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .comment       0x00000000       0x4a libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
- .ARM.attributes
-                0x00000000       0x2c libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
  .text          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
  .data          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
  .bss           0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
@@ -344,6 +353,9 @@ Discarded input sections
  .comment       0x00000000       0x4a libGENERATED_CONFIG_TARGET.a(ecctst_config.c.o)
  .ARM.attributes
                 0x00000000       0x2c libGENERATED_CONFIG_TARGET.a(ecctst_config.c.o)
+ .text          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+ .data          0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+ .bss           0x00000000        0x0 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
  .text          0x00000000        0x0 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
  .data          0x00000000        0x0 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
  .bss           0x00000000        0x0 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
@@ -408,8 +420,6 @@ Discarded input sections
  .text          0x00000000        0x0 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
  .data          0x00000000        0x0 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
  .bss           0x00000000        0x0 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
- .text.INT_SYS_InstallHandler
-                0x00000000       0x20 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
  .text.INT_SYS_SetPriority
                 0x00000000       0x64 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
  .text.INT_SYS_GetPriority
@@ -429,14 +439,8 @@ Discarded input sections
                 0x00000000       0x14 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .text.pTMR_DRV_Deinit
                 0x00000000       0x90 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .text.pTMR_DRV_StartTimerChannels
-                0x00000000       0x18 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .text.pTMR_DRV_StopTimerChannels
                 0x00000000       0x18 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .text.pTMR_DRV_SetTimerPeriodByUs
-                0x00000000       0x50 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .text.pTMR_DRV_InitChannel
-                0x00000000       0x94 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .text.pTMR_DRV_SetTimerPeriodByCount
                 0x00000000       0x10 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .text.pTMR_DRV_GetTimerPeriodByUs
@@ -455,8 +459,6 @@ Discarded input sections
                 0x00000000       0x14 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .text.pTMR_DRV_ClearInterruptFlagTimerChannels
                 0x00000000       0x1c libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .rodata.ptmrIrqId
-                0x00000000        0x4 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .text          0x00000000        0x0 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
  .data          0x00000000        0x0 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
  .bss           0x00000000        0x0 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
@@ -466,25 +468,13 @@ Discarded input sections
                 0x00000000       0x18 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
  .text.CRC_DRV_GetConfig
                 0x00000000       0x30 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .text.CRC_DRV_GetCrc32
-                0x00000000       0x18 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .text.CRC_DRV_GetCrc16
-                0x00000000       0x18 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
  .text.CRC_DRV_GetCrc8
                 0x00000000       0x18 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
  .text.CRC_DRV_WriteData
                 0x00000000       0x1c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .text.CRC_DRV_WriteData16
-                0x00000000       0x1c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .text.CRC_DRV_WriteData32
-                0x00000000       0x1c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .text.CRC_DRV_GetCrcResult
-                0x00000000       0x10 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
  .text          0x00000000        0x0 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
  .data          0x00000000        0x0 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
  .bss           0x00000000        0x0 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
- .text.CRC_GetCrcResult
-                0x00000000       0x2e libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
  .text          0x00000000        0x0 libGENERATED_SDK_TARGET.a(wdg_driver.c.o)
  .data          0x00000000        0x0 libGENERATED_SDK_TARGET.a(wdg_driver.c.o)
  .bss           0x00000000        0x0 libGENERATED_SDK_TARGET.a(wdg_driver.c.o)
@@ -562,22 +552,12 @@ Discarded input sections
                 0x00000000       0x2c libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_DRV_EraseBlock
                 0x00000000       0x78 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .text.FLASH_DRV_EraseSector
-                0x00000000      0x158 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .text.FLASH_DRV_Program
-                0x00000000       0x90 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_DRV_CheckSum
                 0x00000000       0x58 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .text.FLASH_DRV_EnableCmdCompleteInterrupt
-                0x00000000       0x10 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_DRV_DisableCmdCompleteInterrupt
                 0x00000000       0x10 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_DRV_Deinit
                 0x00000000       0x4c libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .text.FLASH_DRV_EnableReadCollisionInterrupt
-                0x00000000       0x10 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .text.FLASH_DRV_Init
-                0x00000000       0x88 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_DRV_SetAsyncMode
                 0x00000000       0x54 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_DRV_DisableReadCollisionInterrupt
@@ -590,8 +570,6 @@ Discarded input sections
                 0x00000000       0x10 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_DRV_DisableDoubleBitFaultInterrupt
                 0x00000000       0x10 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .data.s_tempData
-                0x00000000        0x4 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text          0x00000000        0x0 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
  .data          0x00000000        0x0 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
  .bss           0x00000000        0x0 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
@@ -628,35 +606,17 @@ Discarded input sections
  .bss           0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
  .data          0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
  .bss           0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
- .text          0x00000000       0x40 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
  .data          0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
  .bss           0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
- .ARM.attributes
-                0x00000000       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
- .text          0x00000000       0x5c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
  .data          0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
  .bss           0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
- .debug_frame   0x00000000       0x34 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
- .ARM.attributes
-                0x00000000       0x2c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
- .text          0x00000000      0x198 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
  .data          0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
  .bss           0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
  .ARM.extab     0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
- .ARM.exidx     0x00000000        0x8 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
- .debug_frame   0x00000000       0x3c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
- .ARM.attributes
-                0x00000000       0x2c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
- .text          0x00000000       0x18 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
  .data          0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
  .bss           0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
- .ARM.attributes
-                0x00000000       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
- .text          0x00000000       0x3c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
  .data          0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
  .bss           0x00000000        0x0 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
- .ARM.attributes
-                0x00000000       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
 
 Memory Configuration
 
@@ -676,6 +636,7 @@ LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/app/ecctst_app.c.o
+LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
@@ -684,6 +645,7 @@ LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/ecctst/ecctst.c.o
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/ecctst/ecctst_fls.c.o
 LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/ecctst/ecctst_ram.c.o
+LOAD CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
 LOAD libGENERATED_CONFIG_TARGET.a
 LOAD libGENERATED_SDK_TARGET.a
 END GROUP
@@ -710,7 +672,7 @@ END GROUP
                 0x000000c0                isr_vector_region_end = .
                 0x000000c0                IVT_end = .
 
-.TEXT           0x000000c0     0x1b08
+.TEXT           0x000000c0     0x29d0
                 0x000000c0                . = ALIGN (0x8)
                 0x000000c0                TEXT_start = .
                 0x000000c0                i_region_start = .
@@ -743,323 +705,463 @@ END GROUP
                 0x00000150        0x2 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
                 0x00000150                PTMR_Config
  *fill*         0x00000152        0x2 
+ .rodata.ptmr_channel_0
+                0x00000154        0xc libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
+                0x00000154                ptmr_channel_0
  .rodata.crc_config0
-                0x00000154        0x8 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
-                0x00000154                crc_config0
+                0x00000160        0x8 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
+                0x00000160                crc_config0
  .rodata.CrcTst_AtomicBackGroundConfig
-                0x0000015c       0x10 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+                0x00000168       0x10 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
  .rodata.CrcTst_AtomicFrontGroundConfig
-                0x0000016c       0x10 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+                0x00000178       0x10 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
  .rodata.CrcTst_SignatureDataIn
-                0x0000017c        0x9 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
- *fill*         0x00000185        0x3 
+                0x00000188        0x9 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ *fill*         0x00000191        0x3 
  .rodata.CrcTst_SignatureResult
-                0x00000188        0x8 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+                0x00000194        0x8 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ .rodata.FlsTst_BGndBlocks
+                0x0000019c       0x18 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+                0x0000019c                FlsTst_BGndBlocks
+ .rodata.FlsTst_Config
+                0x000001b4       0x14 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+                0x000001b4                FlsTst_Config
+ .rodata.FlsTst_FGndBlocks
+                0x000001c8       0x18 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+                0x000001c8                FlsTst_FGndBlocks
+ .rodata.crc16_config
+                0x000001e0        0x8 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+                0x000001e0                crc16_config
+ .rodata.crc32_config
+                0x000001e8        0x8 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+                0x000001e8                crc32_config
  .rodata.clockNameMappings
-                0x00000190       0x4e libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
-                0x00000190                clockNameMappings
-                0x000001de                rodata_region_end = .
-                0x000001de                text_region_start = .
+                0x000001f0       0x4e libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x000001f0                clockNameMappings
+ *fill*         0x0000023e        0x2 
+ .rodata.ptmrIrqId
+                0x00000240        0x4 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x00000244                rodata_region_end = .
+                0x00000244                text_region_start = .
  *(.text)
- *fill*         0x000001de        0x2 
- .text          0x000001e0       0x6c libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
-                0x000001e0                RamInit0
- .text          0x0000024c       0x54 libGENERATED_CONFIG_TARGET.a(startup.S.o)
-                0x0000024c                Reset_Handler
- .text          0x000002a0      0x114 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
-                0x000002a0                __aeabi_uidiv
-                0x000002a0                __udivsi3
-                0x000003ac                __aeabi_uidivmod
- .text          0x000003b4        0x4 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
-                0x000003b4                __aeabi_idiv0
-                0x000003b4                __aeabi_ldiv0
+ .text          0x00000244       0x6c libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
+                0x00000244                RamInit0
+ .text          0x000002b0       0x54 libGENERATED_CONFIG_TARGET.a(startup.S.o)
+                0x000002b0                Reset_Handler
+ .text          0x00000304      0x114 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                0x00000304                __aeabi_uidiv
+                0x00000304                __udivsi3
+                0x00000410                __aeabi_uidivmod
+ .text          0x00000418        0x4 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x00000418                __aeabi_idiv0
+                0x00000418                __aeabi_ldiv0
+ .text          0x0000041c       0x40 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+                0x0000041c                __aeabi_uldivmod
+ .text          0x0000045c       0x5c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+                0x0000045c                __muldi3
+                0x0000045c                __aeabi_lmul
+ .text          0x000004b8      0x198 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+                0x000004b8                __udivmoddi4
+ .text          0x00000650       0x18 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+                0x00000650                __clzdi2
+ .text          0x00000668       0x3c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
+                0x00000668                __clzsi2
  *(.text*)
+ .text.ptmr0_interrupt_isr
+                0x000006a4       0x18 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+                0x000006a4                ptmr0_interrupt_isr
  .text.Safety_Init
-                0x000003b8       0x16 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
-                0x000003b8                Safety_Init
- *fill*         0x000003ce        0x2 
- .text.main     0x000003d0       0x74 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
-                0x000003d0                main
+                0x000006bc       0x1c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+                0x000006bc                Safety_Init
+ .text.main     0x000006d8       0x84 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+                0x000006d8                main
  .text.ClkTst_RunTest
-                0x00000444        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
-                0x00000444                ClkTst_RunTest
+                0x0000075c        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
+                0x0000075c                ClkTst_RunTest
  .text.TestCRC_Complete
-                0x00000450        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
-                0x00000450                TestCRC_Complete
+                0x00000768        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+                0x00000768                TestCRC_Complete
  .text.Mcal_TestCrc
-                0x0000045c       0x68 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
-                0x0000045c                Mcal_TestCrc
+                0x00000774       0x68 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+                0x00000774                Mcal_TestCrc
+ .text.FlsTst_TimerIsr
+                0x000007dc       0x80 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x000007dc                FlsTst_TimerIsr
+ .text.FlsTst_RunInjectTest
+                0x0000085c       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x0000085c                FlsTst_RunInjectTest
+ .text.FlsTst_ProcessBgnd
+                0x00000888       0x64 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x00000888                FlsTst_ProcessBgnd
+ .text.FlsTst_WriteSignature
+                0x000008ec       0xe0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x000008ec                FlsTst_WriteSignature
+ .text.FlsTst_InitTimer
+                0x000009cc       0x28 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x000009cc                FlsTst_InitTimer
  .text.StkTst_StackOverflowCallback
-                0x000004c4        0x2 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
-                0x000004c4                StkTst_StackOverflowCallback
- *fill*         0x000004c6        0x2 
+                0x000009f4        0x2 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+                0x000009f4                StkTst_StackOverflowCallback
+ *fill*         0x000009f6        0x2 
  .text.StkTst_PadStack
-                0x000004c8       0x24 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+                0x000009f8       0x24 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
  .text.StkTst_Init
-                0x000004ec       0x30 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
-                0x000004ec                StkTst_Init
+                0x00000a1c       0x30 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+                0x00000a1c                StkTst_Init
  .text.StkTst_MainFunction
-                0x0000051c       0x68 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
-                0x0000051c                StkTst_MainFunction
+                0x00000a4c       0x68 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+                0x00000a4c                StkTst_MainFunction
  .text.CLkTst_SetCmuChsEnable
-                0x00000584       0x38 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x00000ab4       0x38 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
  .text.ClkTst_Init
-                0x000005bc       0x50 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
-                0x000005bc                ClkTst_Init
+                0x00000aec       0x50 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x00000aec                ClkTst_Init
  .text.ClkTst_DeInit
-                0x0000060c       0x30 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
-                0x0000060c                ClkTst_DeInit
+                0x00000b3c       0x30 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x00000b3c                ClkTst_DeInit
  .text.ClkTst_SetInject
-                0x0000063c       0x38 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
-                0x0000063c                ClkTst_SetInject
+                0x00000b6c       0x38 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x00000b6c                ClkTst_SetInject
  .text.ClkTst_ClearInject
-                0x00000674       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
-                0x00000674                ClkTst_ClearInject
+                0x00000ba4       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x00000ba4                ClkTst_ClearInject
  .text.ClkTst_StartTest
-                0x00000694      0x1e8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
-                0x00000694                ClkTst_StartTest
+                0x00000bc4      0x1e8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x00000bc4                ClkTst_StartTest
  .text.CrcTst_Reflect_Whole
-                0x0000087c       0x8e CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x0000087c                CrcTst_Reflect_Whole
- *fill*         0x0000090a        0x2 
+                0x00000dac       0x8e CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00000dac                CrcTst_Reflect_Whole
+ *fill*         0x00000e3a        0x2 
  .text.CrcTst_Hardware
-                0x0000090c       0xf0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x0000090c                CrcTst_Hardware
+                0x00000e3c       0xf0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00000e3c                CrcTst_Hardware
  .text.CrcTst_CalculateCRC16
-                0x000009fc       0x50 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x000009fc                CrcTst_CalculateCRC16
+                0x00000f2c       0x50 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00000f2c                CrcTst_CalculateCRC16
  .text.CrcTst_CalculateCRC32
-                0x00000a4c       0x48 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x00000a4c                CrcTst_CalculateCRC32
+                0x00000f7c       0x48 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00000f7c                CrcTst_CalculateCRC32
  .text.CrcTst_Init
-                0x00000a94       0x80 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x00000a94                CrcTst_Init
+                0x00000fc4       0x80 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00000fc4                CrcTst_Init
  .text.CrcTst_GetRegisterSigture
-                0x00000b14       0x90 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x00000b14                CrcTst_GetRegisterSigture
+                0x00001044       0x90 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00001044                CrcTst_GetRegisterSigture
  .text.CrcTst_GetFgndResult
-                0x00000ba4        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x00000ba4                CrcTst_GetFgndResult
+                0x000010d4        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x000010d4                CrcTst_GetFgndResult
  .text.CrcTst_GetBgndResult
-                0x00000bb0        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x00000bb0                CrcTst_GetBgndResult
+                0x000010e0        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x000010e0                CrcTst_GetBgndResult
  .text.CrcTst_MainFunction
-                0x00000bbc       0xec CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x00000bbc                CrcTst_MainFunction
+                0x000010ec       0xec CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x000010ec                CrcTst_MainFunction
  .text.CrcTst_FgndMain
-                0x00000ca8       0xc0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x00000ca8                CrcTst_FgndMain
+                0x000011d8       0xc0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x000011d8                CrcTst_FgndMain
  .text.CrcTst_InjectionMain
-                0x00000d68       0x14 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
-                0x00000d68                CrcTst_InjectionMain
+                0x00001298       0x14 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00001298                CrcTst_InjectionMain
+ .text.FlsTst_GetSignatureFromFlash
+                0x000012ac       0x16 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ *fill*         0x000012c2        0x2 
+ .text.FlsTst_ResetDetailErrDta
+                0x000012c4       0x1c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .text.FlsTst_ResetResultDta
+                0x000012e0       0x38 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .text.FlsTst_CalculateCrc
+                0x00001318       0x94 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .text.FlsTst_Abort
+                0x000013ac        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x000013ac                FlsTst_Abort
+ .text.FlsTst_GetErrorDetails
+                0x000013b8       0x18 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x000013b8                FlsTst_GetErrorDetails
+ .text.FlsTst_GetTestResultFgnd
+                0x000013d0        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x000013d0                FlsTst_GetTestResultFgnd
+ .text.FlsTst_GetTestSignatureFgnd
+                0x000013dc       0x30 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x000013dc                FlsTst_GetTestSignatureFgnd
+ .text.FlsTst_Init
+                0x0000140c       0x50 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x0000140c                FlsTst_Init
+ .text.FlsTst_MainFunction
+                0x0000145c      0x25c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x0000145c                FlsTst_MainFunction
+ .text.FlsTst_Resume
+                0x000016b8        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x000016b8                FlsTst_Resume
+ .text.FlsTst_StartFgnd
+                0x000016c4       0x64 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x000016c4                FlsTst_StartFgnd
+ .text.FlsTst_Suspend
+                0x00001728       0x1c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x00001728                FlsTst_Suspend
+ .text.FlsTst_StartInject
+                0x00001744       0x7c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x00001744                FlsTst_StartInject
+ .text.FlsTst_GetTestResultInject
+                0x000017c0        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x000017c0                FlsTst_GetTestResultInject
+ .text.FlsTst_GetTestSignatureInject
+                0x000017cc       0x24 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x000017cc                FlsTst_GetTestSignatureInject
  .text.RamInit1
-                0x00000d7c      0x104 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
-                0x00000d7c                RamInit1
+                0x000017f0      0x104 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+                0x000017f0                RamInit1
  .text.RamInit2
-                0x00000e80        0x2 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
-                0x00000e80                RamInit2
- *fill*         0x00000e82        0x2 
+                0x000018f4        0x2 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+                0x000018f4                RamInit2
+ *fill*         0x000018f6        0x2 
  .text.VectorTableCopy
-                0x00000e84       0x3c libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000e84                VectorTableCopy
+                0x000018f8       0x3c libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000018f8                VectorTableCopy
  .text.DefaultISR
-                0x00000ec0        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000ec0                DefaultISR
+                0x00001934        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001934                DefaultISR
  .text.NMI_Handler
-                0x00000ec8        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000ec8                NMI_Handler
+                0x0000193c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x0000193c                NMI_Handler
  .text.HardFault_Handler
-                0x00000ed0        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000ed0                HardFault_Handler
+                0x00001944        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001944                HardFault_Handler
  .text.SVC_Handler
-                0x00000ed8        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000ed8                SVC_Handler
+                0x0000194c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x0000194c                SVC_Handler
  .text.PendSV_Handler
-                0x00000ee0        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000ee0                PendSV_Handler
+                0x00001954        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001954                PendSV_Handler
  .text.DMA0_IRQHandler
-                0x00000ee8        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000ee8                DMA0_IRQHandler
+                0x0000195c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x0000195c                DMA0_IRQHandler
  .text.DMA1_IRQHandler
-                0x00000ef0        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000ef0                DMA1_IRQHandler
+                0x00001964        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001964                DMA1_IRQHandler
  .text.DMA2_IRQHandler
-                0x00000ef8        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000ef8                DMA2_IRQHandler
+                0x0000196c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x0000196c                DMA2_IRQHandler
  .text.DMA3_IRQHandler
-                0x00000f00        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f00                DMA3_IRQHandler
+                0x00001974        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001974                DMA3_IRQHandler
  .text.DMA_Error_IRQHandler
-                0x00000f08        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f08                DMA_Error_IRQHandler
+                0x0000197c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x0000197c                DMA_Error_IRQHandler
  .text.EMU0_IRQHandler
-                0x00000f10        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f10                EMU0_IRQHandler
+                0x00001984        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001984                EMU0_IRQHandler
  .text.MPWM0_Ovf_IRQHandler
-                0x00000f18        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f18                MPWM0_Ovf_IRQHandler
+                0x0000198c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x0000198c                MPWM0_Ovf_IRQHandler
  .text.MPWM0_Ch0_Ch7_IRQHandler
-                0x00000f20        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f20                MPWM0_Ch0_Ch7_IRQHandler
+                0x00001994        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001994                MPWM0_Ch0_Ch7_IRQHandler
  .text.lpTMR0_IRQHandler
-                0x00000f28        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f28                lpTMR0_IRQHandler
+                0x0000199c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x0000199c                lpTMR0_IRQHandler
  .text.GPIOA_IRQHandler
-                0x00000f30        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f30                GPIOA_IRQHandler
+                0x000019a4        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019a4                GPIOA_IRQHandler
  .text.CAN0_ORed_Err_Wakeup_IRQHandler
-                0x00000f38        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f38                CAN0_ORed_Err_Wakeup_IRQHandler
+                0x000019ac        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019ac                CAN0_ORed_Err_Wakeup_IRQHandler
  .text.CAN0_ORed_0_15_MB_IRQHandler
-                0x00000f40        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f40                CAN0_ORed_0_15_MB_IRQHandler
+                0x000019b4        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019b4                CAN0_ORed_0_15_MB_IRQHandler
  .text.eTMR0_CH_0_7_IRQHandler
-                0x00000f48        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f48                eTMR0_CH_0_7_IRQHandler
+                0x000019bc        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019bc                eTMR0_CH_0_7_IRQHandler
  .text.eTMR0_Fault_IRQHandler
-                0x00000f50        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f50                eTMR0_Fault_IRQHandler
+                0x000019c4        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019c4                eTMR0_Fault_IRQHandler
  .text.eTMR0_Ovf_IRQHandler
-                0x00000f58        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f58                eTMR0_Ovf_IRQHandler
+                0x000019cc        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019cc                eTMR0_Ovf_IRQHandler
  .text.GPIOB_IRQHandler
-                0x00000f60        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f60                GPIOB_IRQHandler
+                0x000019d4        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019d4                GPIOB_IRQHandler
  .text.GPIOC_IRQHandler
-                0x00000f68        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f68                GPIOC_IRQHandler
+                0x000019dc        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019dc                GPIOC_IRQHandler
  .text.CAN0_ORed_16_31_MB_IRQHandler
-                0x00000f70        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f70                CAN0_ORed_16_31_MB_IRQHandler
+                0x000019e4        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019e4                CAN0_ORed_16_31_MB_IRQHandler
  .text.GPIOD_IRQHandler
-                0x00000f78        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f78                GPIOD_IRQHandler
+                0x000019ec        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019ec                GPIOD_IRQHandler
  .text.pTMR0_IRQHandler
-                0x00000f80        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f80                pTMR0_IRQHandler
+                0x000019f4        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019f4                pTMR0_IRQHandler
  .text.PCU_CMU_IRQHandler
-                0x00000f88        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f88                PCU_CMU_IRQHandler
+                0x000019fc        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000019fc                PCU_CMU_IRQHandler
  .text.WDG0_IRQHandler
-                0x00000f90        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f90                WDG0_IRQHandler
+                0x00001a04        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a04                WDG0_IRQHandler
  .text.GPIOE_IRQHandler
-                0x00000f98        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000f98                GPIOE_IRQHandler
+                0x00001a0c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a0c                GPIOE_IRQHandler
  .text.I2C0_IRQHandler
-                0x00000fa0        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000fa0                I2C0_IRQHandler
+                0x00001a14        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a14                I2C0_IRQHandler
  .text.SPI0_IRQHandler
-                0x00000fa8        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000fa8                SPI0_IRQHandler
+                0x00001a1c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a1c                SPI0_IRQHandler
  .text.SPI1_IRQHandler
-                0x00000fb0        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000fb0                SPI1_IRQHandler
+                0x00001a24        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a24                SPI1_IRQHandler
  .text.ADC0_IRQHandler
-                0x00000fb8        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000fb8                ADC0_IRQHandler
+                0x00001a2c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a2c                ADC0_IRQHandler
  .text.ACMP0_IRQHandler
-                0x00000fc0        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000fc0                ACMP0_IRQHandler
+                0x00001a34        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a34                ACMP0_IRQHandler
  .text.UART1_IRQHandler
-                0x00000fc8        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000fc8                UART1_IRQHandler
+                0x00001a3c        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a3c                UART1_IRQHandler
  .text.UART0_IRQHandler
-                0x00000fd0        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
-                0x00000fd0                UART0_IRQHandler
+                0x00001a44        0x8 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00001a44                UART0_IRQHandler
  .text.INT_SYS_ConfigInit
-                0x00000fd8        0xc libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
-                0x00000fd8                INT_SYS_ConfigInit
+                0x00001a4c        0xc libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+                0x00001a4c                INT_SYS_ConfigInit
  .text.CLOCK_SYS_ConfigureSystemClock
-                0x00000fe4       0x3c libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x00001a58       0x3c libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
  .text.CLOCK_SYS_WaitFXOSCValid
-                0x00001020       0x90 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
-                0x00001020                CLOCK_SYS_WaitFXOSCValid
+                0x00001a94       0x90 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x00001a94                CLOCK_SYS_WaitFXOSCValid
  .text.CLOCK_DRV_GetFreq
-                0x000010b0      0x13c libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
-                0x000010b0                CLOCK_DRV_GetFreq
+                0x00001b24      0x13c libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x00001b24                CLOCK_DRV_GetFreq
  .text.CLOCK_SYS_Init
-                0x000011ec       0x18 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
-                0x000011ec                CLOCK_SYS_Init
+                0x00001c60       0x18 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x00001c60                CLOCK_SYS_Init
  .text.CLOCK_SYS_GetFreq
-                0x00001204        0x8 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
-                0x00001204                CLOCK_SYS_GetFreq
+                0x00001c78        0x8 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x00001c78                CLOCK_SYS_GetFreq
  .text.CLOCK_DRV_Init
-                0x0000120c      0x334 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
-                0x0000120c                CLOCK_DRV_Init
+                0x00001c80      0x334 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x00001c80                CLOCK_DRV_Init
  .text.CLOCK_SYS_UpdateConfiguration
-                0x00001540      0x110 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
-                0x00001540                CLOCK_SYS_UpdateConfiguration
+                0x00001fb4      0x110 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x00001fb4                CLOCK_SYS_UpdateConfiguration
  .text.PINS_DRV_Init
-                0x00001650       0x1c libGENERATED_SDK_TARGET.a(pins_driver.c.o)
-                0x00001650                PINS_DRV_Init
+                0x000020c4       0x1c libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+                0x000020c4                PINS_DRV_Init
  .text.PINS_Init
-                0x0000166c      0x168 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
-                0x0000166c                PINS_Init
+                0x000020e0      0x168 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+                0x000020e0                PINS_Init
+ .text.INT_SYS_InstallHandler
+                0x00002248       0x20 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+                0x00002248                INT_SYS_InstallHandler
  .text.INT_SYS_EnableIRQ
-                0x000017d4       0x18 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
-                0x000017d4                INT_SYS_EnableIRQ
+                0x00002268       0x18 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+                0x00002268                INT_SYS_EnableIRQ
  .text.INT_SYS_DisableIRQ
-                0x000017ec       0x20 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
-                0x000017ec                INT_SYS_DisableIRQ
+                0x00002280       0x20 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+                0x00002280                INT_SYS_DisableIRQ
  .text.INT_SYS_EnableIRQGlobal
-                0x0000180c       0x1c libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
-                0x0000180c                INT_SYS_EnableIRQGlobal
+                0x000022a0       0x1c libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+                0x000022a0                INT_SYS_EnableIRQGlobal
  .text.INT_SYS_DisableIRQGlobal
-                0x00001828       0x10 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
-                0x00001828                INT_SYS_DisableIRQGlobal
+                0x000022bc       0x10 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+                0x000022bc                INT_SYS_DisableIRQGlobal
  .text.pTMR_Update_ClockFreq
-                0x00001838       0x4c libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x000022cc       0x4c libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .text.pTMR_DRV_Init
-                0x00001884       0xcc libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
-                0x00001884                pTMR_DRV_Init
+                0x00002318       0xcc libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x00002318                pTMR_DRV_Init
+ .text.pTMR_DRV_StartTimerChannels
+                0x000023e4       0x18 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x000023e4                pTMR_DRV_StartTimerChannels
+ .text.pTMR_DRV_SetTimerPeriodByUs
+                0x000023fc       0x50 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x000023fc                pTMR_DRV_SetTimerPeriodByUs
+ .text.pTMR_DRV_InitChannel
+                0x0000244c       0x94 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x0000244c                pTMR_DRV_InitChannel
  .text.CRC_DRV_Configure
-                0x00001950       0x58 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
-                0x00001950                CRC_DRV_Configure
+                0x000024e0       0x58 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x000024e0                CRC_DRV_Configure
  .text.CRC_DRV_Init
-                0x000019a8       0x1c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
-                0x000019a8                CRC_DRV_Init
+                0x00002538       0x1c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x00002538                CRC_DRV_Init
+ .text.CRC_DRV_GetCrc32
+                0x00002554       0x18 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x00002554                CRC_DRV_GetCrc32
+ .text.CRC_DRV_GetCrc16
+                0x0000256c       0x18 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x0000256c                CRC_DRV_GetCrc16
+ .text.CRC_DRV_WriteData16
+                0x00002584       0x1c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x00002584                CRC_DRV_WriteData16
+ .text.CRC_DRV_WriteData32
+                0x000025a0       0x1c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x000025a0                CRC_DRV_WriteData32
+ .text.CRC_DRV_GetCrcResult
+                0x000025bc       0x10 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x000025bc                CRC_DRV_GetCrcResult
  .text.CRC_Init
-                0x000019c4       0x2a libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
-                0x000019c4                CRC_Init
- *fill*         0x000019ee        0x2 
+                0x000025cc       0x2a libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+                0x000025cc                CRC_Init
+ .text.CRC_GetCrcResult
+                0x000025f6       0x2e libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+                0x000025f6                CRC_GetCrcResult
  .text.FLASH_GetSectorSize
-                0x000019f0       0x40 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x00002624       0x40 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_StateCalcShiftSum
-                0x00001a30       0x20 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x00002664       0x20 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.FLASH_EventCallback
-                0x00001a50       0x18 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x00002684       0x18 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .text.EFM_IRQHandler
-                0x00001a68       0xe4 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
-                0x00001a68                EFM_IRQHandler
+                0x0000269c       0xe4 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x0000269c                EFM_IRQHandler
+ .text.FLASH_DRV_EraseSector
+                0x00002780      0x158 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x00002780                FLASH_DRV_EraseSector
+ .text.FLASH_DRV_Program
+                0x000028d8       0x90 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x000028d8                FLASH_DRV_Program
+ .text.FLASH_DRV_EnableCmdCompleteInterrupt
+                0x00002968       0x10 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x00002968                FLASH_DRV_EnableCmdCompleteInterrupt
+ .text.FLASH_DRV_EnableReadCollisionInterrupt
+                0x00002978       0x10 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x00002978                FLASH_DRV_EnableReadCollisionInterrupt
+ .text.FLASH_DRV_Init
+                0x00002988       0x88 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x00002988                FLASH_DRV_Init
  .text.SystemInit
-                0x00001b4c       0x40 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
-                0x00001b4c                SystemInit
+                0x00002a10       0x40 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+                0x00002a10                SystemInit
  .text.SystemSoftwareReset
-                0x00001b8c       0x1c libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
-                0x00001b8c                SystemSoftwareReset
+                0x00002a50       0x1c libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+                0x00002a50                SystemSoftwareReset
  .text.SysTick_Handler
-                0x00001ba8       0x10 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
-                0x00001ba8                SysTick_Handler
+                0x00002a6c       0x10 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+                0x00002a6c                SysTick_Handler
+ *fill*         0x00002a7c        0x4 
  .text.SysTick_Handler.__stub
-                0x00001bb8       0x10 linker stubs
-                0x00001bc8                text_region_end = .
-                0x00001bc8                TEXT_end = .
+                0x00002a80       0x10 linker stubs
+                0x00002a90                text_region_end = .
+                0x00002a90                TEXT_end = .
 
-.ARM            0x00001bc8        0x0
-                0x00001bc8                . = ALIGN (0x8)
-                0x00001bc8                ARM_start = .
-                0x00001bc8                ARM.exidx_region_start = .
+.ARM            0x00002a90        0x8
+                0x00002a90                . = ALIGN (0x8)
+ *fill*         0x00002a90        0x0 
+                0x00002a90                ARM_start = .
+                0x00002a90                ARM.exidx_region_start = .
  *(.ARM.exidx)
+ .ARM.exidx     0x00002a90        0x8 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
  *(.ARM.exidx*)
-                0x00001bc8                ARM.exidx_region_end = .
-                0x00001bc8                ARM_end = .
-                0x00001bc8                CODE_RAM_rom_start_not_align = .
-                0x00001bc8                CODE_RAM_rom_start = ((((CODE_RAM_rom_start_not_align + 0x8) - 0x1) / 0x8) * 0x8)
-                0x00001d20                CODE_RAM_rom_end = ((CODE_RAM_rom_start + CODE_RAM_ram_end) - CODE_RAM_ram_start)
-                0x00001d20                DATA_RAM_rom_start_not_align = CODE_RAM_rom_end
-                0x00001d20                DATA_RAM_rom_start = ((((DATA_RAM_rom_start_not_align + 0x8) - 0x1) / 0x8) * 0x8)
-                0x00001d94                DATA_RAM_rom_end = ((DATA_RAM_rom_start + DATA_RAM_ram_end) - DATA_RAM_ram_start)
+                0x00002a98                ARM.exidx_region_end = .
+                0x00002a98                ARM_end = .
+                0x00002a98                CODE_RAM_rom_start_not_align = .
+                0x00002a98                CODE_RAM_rom_start = ((((CODE_RAM_rom_start_not_align + 0x8) - 0x1) / 0x8) * 0x8)
+                0x00002bf0                CODE_RAM_rom_end = ((CODE_RAM_rom_start + CODE_RAM_ram_end) - CODE_RAM_ram_start)
+                0x00002bf0                DATA_RAM_rom_start_not_align = CODE_RAM_rom_end
+                0x00002bf0                DATA_RAM_rom_start = ((((DATA_RAM_rom_start_not_align + 0x8) - 0x1) / 0x8) * 0x8)
+                0x00002c80                DATA_RAM_rom_end = ((DATA_RAM_rom_start + DATA_RAM_ram_end) - DATA_RAM_ram_start)
 
 .IVT_RAM        0x20000000       0xc0
                 0x20000000                . = ALIGN (0x400)
@@ -1082,7 +1184,7 @@ END GROUP
                 0x200000c0                bss.ramtst_region_end = .
                 0x200000c0                SafLib_RAM_end = .
 
-.BSS            0x200000c8       0x5c
+.BSS            0x200000c8      0x150
                 0x200000c8                . = ALIGN (0x4)
                 0x200000c8                BSS_start = .
                 0x200000c8                bss_region_start = .
@@ -1096,119 +1198,205 @@ END GROUP
  .bss.CrcTst_BgndTimeOut
                 0x200000cd        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
                 0x200000cd                CrcTst_BgndTimeOut
- *fill*         0x200000ce        0x2 
+ .bss.FlsTst_BgndTaskFlag
+                0x200000ce        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x200000ce                FlsTst_BgndTaskFlag
+ .bss.FlsTst_DemoAbortEn
+                0x200000cf        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x200000cf                FlsTst_DemoAbortEn
+ .bss.FlsTst_DemoBlockCrc16
+                0x200000d0        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x200000d0                FlsTst_DemoBlockCrc16
+ .bss.FlsTst_DemoBlockCrc32
+                0x200000d4        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x200000d4                FlsTst_DemoBlockCrc32
+ .bss.FlsTst_DemoErrorDetails
+                0x200000d8       0x24 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x200000d8                FlsTst_DemoErrorDetails
+ .bss.FlsTst_DemoInjectCrc32
+                0x200000fc        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x200000fc                FlsTst_DemoInjectCrc32
+ .bss.FlsTst_DemoResumeEn
+                0x20000100        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x20000100                FlsTst_DemoResumeEn
+ .bss.FlsTst_DemoSuspendEn
+                0x20000101        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x20000101                FlsTst_DemoSuspendEn
+ *fill*         0x20000102        0x2 
+ .bss.FlsTst_FgndErrCnt
+                0x20000104        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x20000104                FlsTst_FgndErrCnt
+ .bss.FlsTst_InjectErrCnt
+                0x20000108        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x20000108                FlsTst_InjectErrCnt
+ .bss.FlsTst_InjectSignature
+                0x2000010c        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x2000010c                FlsTst_InjectSignature
+ .bss.FlsTst_TimerCnt
+                0x20000110        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x20000110                FlsTst_TimerCnt
+ .bss.FlsTst_WriteSignatureMenu
+                0x20000114        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                0x20000114                FlsTst_WriteSignatureMenu
+ .bss.TestFgndTestBlockId.0
+                0x20000115        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ *fill*         0x20000116        0x2 
  .bss.StkTst_DriverState
-                0x200000d0        0x8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+                0x20000118        0x8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
  .bss.ClkTst_CmuCtrlRegisterVal
-                0x200000d8        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x20000120        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
  .bss.ClkTst_SetupList
-                0x200000dc        0x2 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
- *fill*         0x200000de        0x2 
+                0x20000124        0x2 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ *fill*         0x20000126        0x2 
  .bss.gClkTstConfigPtr
-                0x200000e0        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x20000128        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
  .bss.gClktstChannelResult
-                0x200000e4        0x2 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
- *fill*         0x200000e6        0x2 
+                0x2000012c        0x2 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ *fill*         0x2000012e        0x2 
  .bss.gClktstResult
-                0x200000e8        0x8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x20000130        0x8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
  .bss.gClktstState
-                0x200000f0        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x20000138        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
  .bss.CrcTst_CrcHardIsBusy
-                0x200000f1        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x20000139        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
  .bss.CrcTst_FaultInjectEn
-                0x200000f2        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
- *fill*         0x200000f3        0x1 
+                0x2000013a        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ *fill*         0x2000013b        0x1 
+ .bss.FlsTst_BgndTestIntervalId
+                0x2000013c        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x2000013c                FlsTst_BgndTestIntervalId
+ .bss.FlsTst_ConfigPtr
+                0x20000140        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .bss.FlsTst_CurBgndTestResult
+                0x20000144       0x14 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x20000144                FlsTst_CurBgndTestResult
+ .bss.FlsTst_CurrentState
+                0x20000158        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ *fill*         0x20000159        0x3 
+ .bss.FlsTst_ErrDetail
+                0x2000015c       0x24 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .bss.FlsTst_InjectTestResult
+                0x20000180        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ *fill*         0x20000181        0x3 
+ .bss.FlsTst_InjectTestSignature
+                0x20000184        0x4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .bss.FlsTst_LastBgndTestResult
+                0x20000188       0x14 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x20000188                FlsTst_LastBgndTestResult
+ .bss.FlsTst_LastFgndResult
+                0x2000019c        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ *fill*         0x2000019d        0x3 
+ .bss.FlsTst_LastFgndSignature
+                0x200001a0        0x8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x200001a0                FlsTst_LastFgndSignature
+ .bss.FlsTst_TestComplete
+                0x200001a8        0x1 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ *fill*         0x200001a9        0x3 
+ .bss.FlsTst_Var
+                0x200001ac        0xc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                0x200001ac                FlsTst_Var
  .bss.g_clockManCallbacksArr
-                0x200000f4        0x4 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
-                0x200000f4                g_clockManCallbacksArr
+                0x200001b8        0x4 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+                0x200001b8                g_clockManCallbacksArr
+ .bss.flash_config0
+                0x200001bc        0x8 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
+                0x200001bc                flash_config0
+ .bss.flash_config0_State
+                0x200001c4       0x28 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
+                0x200001c4                flash_config0_State
  .bss.AtomicBgndResults
-                0x200000f8        0x1 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
- *fill*         0x200000f9        0x3 
+                0x200001ec        0x1 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ *fill*         0x200001ed        0x3 
  .bss.AtomicFgndResults
-                0x200000fc        0x1 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
- *fill*         0x200000fd        0x3 
+                0x200001f0        0x1 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ *fill*         0x200001f1        0x3 
  .bss.g_clockState
-                0x20000100       0x10 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x200001f4       0x10 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
  .bss.g_fxoscClkFreq
-                0x20000110        0x4 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x20000204        0x4 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
  .bss.g_interruptDisableCount
-                0x20000114        0x4 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+                0x20000208        0x4 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
  .bss.s_ptmrSourceClockFrequency
-                0x20000118        0x4 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x2000020c        0x4 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .bss.s_FlashStatePtr
-                0x2000011c        0x4 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x20000210        0x4 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .bss.s_osif_tick_cnt
-                0x20000120        0x4 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
-                0x20000124                bss_region_end = .
-                0x20000124                cortst_ram_test_code_region_start = .
+                0x20000214        0x4 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+                0x20000218                bss_region_end = .
+                0x20000218                cortst_ram_test_code_region_start = .
  *(.cortst_ram_test_code)
-                0x20000124                cortst_ram_test_code_region_end = .
-                0x20000124                BSS_end = .
+                0x20000218                cortst_ram_test_code_region_end = .
+                0x20000218                BSS_end = .
 
-.CODE_RAM       0x20000128      0x158 load address 0x00001bc8
-                0x20000128                . = ALIGN (0x4)
-                0x20000128                CODE_RAM_ram_start = .
-                0x20000128                CODE_RAM_start = .
-                0x20000128                . = ALIGN (0x4)
-                0x20000128                code_ram_region_start = .
+.CODE_RAM       0x20000218      0x158 load address 0x00002a98
+                0x20000218                . = ALIGN (0x4)
+                0x20000218                CODE_RAM_ram_start = .
+                0x20000218                CODE_RAM_start = .
+                0x20000218                . = ALIGN (0x4)
+                0x20000218                code_ram_region_start = .
  *(.code_ram)
- .code_ram      0x20000128      0x138 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .code_ram      0x20000218      0x138 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .code_ram.__stub
-                0x20000260       0x20 linker stubs
-                0x20000280                code_ram_region_end = .
-                0x20000280                CODE_RAM_end = .
-                0x20000280                CODE_RAM_ram_end = .
+                0x20000350       0x20 linker stubs
+                0x20000370                code_ram_region_end = .
+                0x20000370                CODE_RAM_end = .
+                0x20000370                CODE_RAM_ram_end = .
                 0x00000001                ASSERT (((CODE_RAM_ram_end - CODE_RAM_ram_start) == (CODE_RAM_rom_end - CODE_RAM_rom_start)), Copy Section CODE_RAM Size non-aligned)
 
-.glue_7         0x20000280        0x0 load address 0x00001d20
- .glue_7        0x20000280        0x0 linker stubs
+.glue_7         0x20000370        0x0 load address 0x00002bf0
+ .glue_7        0x20000370        0x0 linker stubs
 
-.glue_7t        0x20000280        0x0 load address 0x00001d20
- .glue_7t       0x20000280        0x0 linker stubs
+.glue_7t        0x20000370        0x0 load address 0x00002bf0
+ .glue_7t       0x20000370        0x0 linker stubs
 
-.vfp11_veneer   0x20000280        0x0 load address 0x00001d20
- .vfp11_veneer  0x20000280        0x0 linker stubs
+.vfp11_veneer   0x20000370        0x0 load address 0x00002bf0
+ .vfp11_veneer  0x20000370        0x0 linker stubs
 
-.v4_bx          0x20000280        0x0 load address 0x00001d20
- .v4_bx         0x20000280        0x0 linker stubs
+.v4_bx          0x20000370        0x0 load address 0x00002bf0
+ .v4_bx         0x20000370        0x0 linker stubs
 
-.iplt           0x20000280        0x0 load address 0x00001d20
- .iplt          0x20000280        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+.iplt           0x20000370        0x0 load address 0x00002bf0
+ .iplt          0x20000370        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
 
-.igot.plt       0x20000280        0x0 load address 0x00001d20
- .igot.plt      0x20000280        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+.igot.plt       0x20000370        0x0 load address 0x00002bf0
+ .igot.plt      0x20000370        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
 
-.rel.dyn        0x20000280        0x0 load address 0x00001d20
- .rel.iplt      0x20000280        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+.rel.dyn        0x20000370        0x0 load address 0x00002bf0
+ .rel.iplt      0x20000370        0x0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
 
-.DATA_RAM       0x20000280       0x74 load address 0x00001d20
-                0x20000280                . = ALIGN (0x4)
-                0x20000280                DATA_RAM_ram_start = .
-                0x20000280                DATA_RAM_start = .
-                0x20000280                data_region_start = .
+.DATA_RAM       0x20000370       0x90 load address 0x00002bf0
+                0x20000370                . = ALIGN (0x4)
+                0x20000370                DATA_RAM_ram_start = .
+                0x20000370                DATA_RAM_start = .
+                0x20000370                data_region_start = .
  *(.data)
  *(.data*)
  .data.CrcTst_DriverState
-                0x20000280       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x20000370       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
  .data.clock_config0ClockManager
-                0x200002a0       0x10 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
-                0x200002a0                clock_config0ClockManager
+                0x20000390       0x10 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+                0x20000390                clock_config0ClockManager
  .data.clock_config0PeripheralClockConfig
-                0x200002b0       0x18 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
-                0x200002b0                clock_config0PeripheralClockConfig
+                0x200003a0       0x18 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+                0x200003a0                clock_config0PeripheralClockConfig
  .data.g_clockManConfigsArr
-                0x200002c8        0x4 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
-                0x200002c8                g_clockManConfigsArr
+                0x200003b8        0x4 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+                0x200003b8                g_clockManConfigsArr
  .data.CrcTst_Config
-                0x200002cc       0x24 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
-                0x200002cc                CrcTst_Config
+                0x200003bc       0x24 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+                0x200003bc                CrcTst_Config
+ .data.FlsTst_InjectBlocks
+                0x200003e0       0x18 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+                0x200003e0                FlsTst_InjectBlocks
+ .data.s_tempData
+                0x200003f8        0x4 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
  .data.SystemCoreClock
-                0x200002f0        0x4 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
-                0x200002f0                SystemCoreClock
-                0x200002f4                data_region_end = .
-                0x200002f4                . = ALIGN (0x4)
-                0x200002f4                DATA_RAM_end = .
-                0x200002f4                DATA_RAM_ram_end = .
+                0x200003fc        0x4 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+                0x200003fc                SystemCoreClock
+                0x20000400                data_region_end = .
+                0x20000400                . = ALIGN (0x4)
+                0x20000400                DATA_RAM_end = .
+                0x20000400                DATA_RAM_ram_end = .
                 0x00000001                ASSERT (((DATA_RAM_ram_end - DATA_RAM_ram_start) == (DATA_RAM_rom_end - DATA_RAM_rom_start)), Copy Section DATA_RAM Size non-aligned)
                 0x00000000                IVT_memory_start = ORIGIN (MEMORY_IVT)
                 0x000000c0                IVT_memory_end = (ORIGIN (MEMORY_IVT) + LENGTH (MEMORY_IVT))
@@ -1231,247 +1419,277 @@ END GROUP
 OUTPUT(LE1_Safetytst_demo.elf elf32-littlearm)
 LOAD linker stubs
 
-.debug_info     0x00000000     0xfaf2
- .debug_info    0x00000000     0x103a CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
- .debug_info    0x0000103a       0xbb CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
- .debug_info    0x000010f5      0x2e5 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
- .debug_info    0x000013da       0x8c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
- .debug_info    0x00001466      0x65d CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
- .debug_info    0x00001ac3      0x185 CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
- .debug_info    0x00001c48      0xcb4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
- .debug_info    0x000028fc      0xd36 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
- .debug_info    0x00003632      0xac6 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
- .debug_info    0x000040f8      0x416 libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
- .debug_info    0x0000450e       0xb2 libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
- .debug_info    0x000045c0       0x26 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
- .debug_info    0x000045e6      0x398 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
- .debug_info    0x0000497e       0x38 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
- .debug_info    0x000049b6       0x26 libGENERATED_CONFIG_TARGET.a(startup.S.o)
- .debug_info    0x000049dc      0x94f libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
- .debug_info    0x0000532b       0xb4 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
- .debug_info    0x000053df      0x169 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
- .debug_info    0x00005548      0x15a libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
- .debug_info    0x000056a2      0x2df libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
- .debug_info    0x00005981     0x27c0 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
- .debug_info    0x00008141     0x13b0 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
- .debug_info    0x000094f1      0x667 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
- .debug_info    0x00009b58      0x7b7 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
- .debug_info    0x0000a30f     0x1774 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .debug_info    0x0000ba83     0x10a7 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .debug_info    0x0000cb2a      0x5a6 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
- .debug_info    0x0000d0d0     0x1b5b libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .debug_info    0x0000ec2b      0x3b5 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
- .debug_info    0x0000efe0      0xb12 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+.debug_info     0x00000000    0x12465
+ .debug_info    0x00000000     0x1184 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+ .debug_info    0x00001184       0xbb CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
+ .debug_info    0x0000123f      0x2e5 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+ .debug_info    0x00001524      0xfaf CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .debug_info    0x000024d3       0x8c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+ .debug_info    0x0000255f      0x65d CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+ .debug_info    0x00002bbc      0x185 CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
+ .debug_info    0x00002d41      0xcb4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ .debug_info    0x000039f5      0xd36 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ .debug_info    0x0000472b     0x12db CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .debug_info    0x00005a06      0xac6 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+ .debug_info    0x000064cc      0x416 libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
+ .debug_info    0x000068e2       0xb2 libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
+ .debug_info    0x00006994       0x26 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
+ .debug_info    0x000069ba      0x398 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+ .debug_info    0x00006d52       0x38 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+ .debug_info    0x00006d8a       0x26 libGENERATED_CONFIG_TARGET.a(startup.S.o)
+ .debug_info    0x00006db0      0x94f libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+ .debug_info    0x000076ff       0xb4 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+ .debug_info    0x000077b3      0x169 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
+ .debug_info    0x0000791c      0x15a libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
+ .debug_info    0x00007a76      0x265 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
+ .debug_info    0x00007cdb      0x2df libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ .debug_info    0x00007fba      0x33a libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+ .debug_info    0x000082f4     0x27c0 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+ .debug_info    0x0000aab4     0x13b0 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+ .debug_info    0x0000be64      0x667 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+ .debug_info    0x0000c4cb      0x7b7 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+ .debug_info    0x0000cc82     0x1774 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+ .debug_info    0x0000e3f6     0x10a7 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+ .debug_info    0x0000f49d      0x5a6 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+ .debug_info    0x0000fa43     0x1b5b libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .debug_info    0x0001159e      0x3b5 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+ .debug_info    0x00011953      0xb12 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
 
-.debug_abbrev   0x00000000     0x3583
- .debug_abbrev  0x00000000      0x221 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
- .debug_abbrev  0x00000221       0x64 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
- .debug_abbrev  0x00000285      0x10c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
- .debug_abbrev  0x00000391       0x44 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
- .debug_abbrev  0x000003d5      0x2a5 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
- .debug_abbrev  0x0000067a       0xa0 CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
- .debug_abbrev  0x0000071a      0x39a CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
- .debug_abbrev  0x00000ab4      0x386 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
- .debug_abbrev  0x00000e3a      0x142 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
- .debug_abbrev  0x00000f7c      0x10b libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
- .debug_abbrev  0x00001087       0x70 libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
- .debug_abbrev  0x000010f7       0x14 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
- .debug_abbrev  0x0000110b      0x187 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
- .debug_abbrev  0x00001292       0x2e libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
- .debug_abbrev  0x000012c0       0x14 libGENERATED_CONFIG_TARGET.a(startup.S.o)
- .debug_abbrev  0x000012d4      0x16b libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
- .debug_abbrev  0x0000143f       0x64 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
- .debug_abbrev  0x000014a3       0x9a libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
- .debug_abbrev  0x0000153d       0x9a libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
- .debug_abbrev  0x000015d7       0xdf libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
- .debug_abbrev  0x000016b6      0x4b1 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
- .debug_abbrev  0x00001b67      0x34d libGENERATED_SDK_TARGET.a(pins_driver.c.o)
- .debug_abbrev  0x00001eb4      0x1f2 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
- .debug_abbrev  0x000020a6      0x23e libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
- .debug_abbrev  0x000022e4      0x480 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .debug_abbrev  0x00002764      0x325 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .debug_abbrev  0x00002a89      0x1fc libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
- .debug_abbrev  0x00002c85      0x489 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .debug_abbrev  0x0000310e      0x16b libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
- .debug_abbrev  0x00003279      0x30a libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+.debug_abbrev   0x00000000     0x3cda
+ .debug_abbrev  0x00000000      0x232 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+ .debug_abbrev  0x00000232       0x64 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
+ .debug_abbrev  0x00000296      0x10c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+ .debug_abbrev  0x000003a2      0x22c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .debug_abbrev  0x000005ce       0x44 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+ .debug_abbrev  0x00000612      0x2a5 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+ .debug_abbrev  0x000008b7       0xa0 CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
+ .debug_abbrev  0x00000957      0x39a CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ .debug_abbrev  0x00000cf1      0x386 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ .debug_abbrev  0x00001077      0x398 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .debug_abbrev  0x0000140f      0x142 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+ .debug_abbrev  0x00001551      0x10b libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
+ .debug_abbrev  0x0000165c       0x70 libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
+ .debug_abbrev  0x000016cc       0x14 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
+ .debug_abbrev  0x000016e0      0x187 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+ .debug_abbrev  0x00001867       0x2e libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+ .debug_abbrev  0x00001895       0x14 libGENERATED_CONFIG_TARGET.a(startup.S.o)
+ .debug_abbrev  0x000018a9      0x16b libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+ .debug_abbrev  0x00001a14       0x64 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+ .debug_abbrev  0x00001a78       0x9a libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
+ .debug_abbrev  0x00001b12       0x9a libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
+ .debug_abbrev  0x00001bac       0xba libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
+ .debug_abbrev  0x00001c66       0xdf libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ .debug_abbrev  0x00001d45       0xc8 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+ .debug_abbrev  0x00001e0d      0x4b1 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+ .debug_abbrev  0x000022be      0x34d libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+ .debug_abbrev  0x0000260b      0x1f2 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+ .debug_abbrev  0x000027fd      0x23e libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+ .debug_abbrev  0x00002a3b      0x480 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+ .debug_abbrev  0x00002ebb      0x325 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+ .debug_abbrev  0x000031e0      0x1fc libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+ .debug_abbrev  0x000033dc      0x489 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .debug_abbrev  0x00003865      0x16b libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+ .debug_abbrev  0x000039d0      0x30a libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
 
-.debug_aranges  0x00000000      0x910
+.debug_aranges  0x00000000      0xa50
  .debug_aranges
-                0x00000000       0x28 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+                0x00000000       0x30 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
  .debug_aranges
-                0x00000028       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
+                0x00000030       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
  .debug_aranges
-                0x00000048       0x28 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+                0x00000050       0x28 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
  .debug_aranges
-                0x00000070       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+                0x00000078       0x48 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
  .debug_aranges
-                0x00000090       0x48 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+                0x000000c0       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
  .debug_aranges
-                0x000000d8       0x18 CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
+                0x000000e0       0x48 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
  .debug_aranges
-                0x000000f0       0x50 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x00000128       0x18 CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
  .debug_aranges
-                0x00000140       0xb8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00000140       0x50 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
  .debug_aranges
-                0x000001f8       0x18 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+                0x00000190       0xb8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
  .debug_aranges
-                0x00000210       0x18 libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
+                0x00000248       0xc0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
  .debug_aranges
-                0x00000228       0x18 libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
+                0x00000308       0x18 libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
  .debug_aranges
-                0x00000240       0x20 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
+                0x00000320       0x18 libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
  .debug_aranges
-                0x00000260       0x20 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+                0x00000338       0x18 libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
  .debug_aranges
-                0x00000280       0x20 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+                0x00000350       0x20 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
  .debug_aranges
-                0x000002a0       0x20 libGENERATED_CONFIG_TARGET.a(startup.S.o)
+                0x00000370       0x20 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
  .debug_aranges
-                0x000002c0      0x148 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x00000390       0x20 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
  .debug_aranges
-                0x00000408       0x20 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+                0x000003b0       0x20 libGENERATED_CONFIG_TARGET.a(startup.S.o)
  .debug_aranges
-                0x00000428       0x18 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
+                0x000003d0      0x148 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
  .debug_aranges
-                0x00000440       0x18 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
+                0x00000518       0x20 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
  .debug_aranges
-                0x00000458       0x18 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+                0x00000538       0x18 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
  .debug_aranges
-                0x00000470       0x78 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x00000550       0x18 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
  .debug_aranges
-                0x000004e8       0xc0 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+                0x00000568       0x18 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
  .debug_aranges
-                0x000005a8       0x28 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+                0x00000580       0x18 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
  .debug_aranges
-                0x000005d0       0x68 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+                0x00000598       0x18 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
  .debug_aranges
-                0x00000638       0xa8 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x000005b0       0x78 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
  .debug_aranges
-                0x000006e0       0x78 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x00000628       0xc0 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
  .debug_aranges
-                0x00000758       0x28 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+                0x000006e8       0x28 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
  .debug_aranges
-                0x00000780       0xe8 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x00000710       0x68 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
  .debug_aranges
-                0x00000868       0x38 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+                0x00000778       0xa8 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .debug_aranges
-                0x000008a0       0x70 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+                0x00000820       0x78 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+ .debug_aranges
+                0x00000898       0x28 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+ .debug_aranges
+                0x000008c0       0xe8 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .debug_aranges
+                0x000009a8       0x38 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+ .debug_aranges
+                0x000009e0       0x70 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
 
-.debug_ranges   0x00000000      0xd60
- .debug_ranges  0x00000000       0x18 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
- .debug_ranges  0x00000018       0x10 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
- .debug_ranges  0x00000028       0x18 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
- .debug_ranges  0x00000040       0x10 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
- .debug_ranges  0x00000050       0xc8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
- .debug_ranges  0x00000118      0x280 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
- .debug_ranges  0x00000398       0xf0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
- .debug_ranges  0x00000488       0x10 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
- .debug_ranges  0x00000498       0x10 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
- .debug_ranges  0x000004a8      0x138 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
- .debug_ranges  0x000005e0       0x10 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
- .debug_ranges  0x000005f0      0x250 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
- .debug_ranges  0x00000840       0xe0 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
- .debug_ranges  0x00000920       0x18 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
- .debug_ranges  0x00000938       0x88 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
- .debug_ranges  0x000009c0       0xc8 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .debug_ranges  0x00000a88       0xb0 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .debug_ranges  0x00000b38       0x18 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
- .debug_ranges  0x00000b50      0x140 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .debug_ranges  0x00000c90       0x28 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
- .debug_ranges  0x00000cb8       0xa8 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+.debug_ranges   0x00000000      0xeb0
+ .debug_ranges  0x00000000       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+ .debug_ranges  0x00000020       0x10 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
+ .debug_ranges  0x00000030       0x18 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+ .debug_ranges  0x00000048       0x38 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .debug_ranges  0x00000080       0x10 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+ .debug_ranges  0x00000090       0xc8 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+ .debug_ranges  0x00000158      0x280 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ .debug_ranges  0x000003d8       0xf0 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ .debug_ranges  0x000004c8      0x110 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .debug_ranges  0x000005d8       0x10 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+ .debug_ranges  0x000005e8       0x10 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+ .debug_ranges  0x000005f8      0x138 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+ .debug_ranges  0x00000730       0x10 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+ .debug_ranges  0x00000740      0x250 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+ .debug_ranges  0x00000990       0xe0 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+ .debug_ranges  0x00000a70       0x18 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+ .debug_ranges  0x00000a88       0x88 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+ .debug_ranges  0x00000b10       0xc8 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+ .debug_ranges  0x00000bd8       0xb0 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+ .debug_ranges  0x00000c88       0x18 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+ .debug_ranges  0x00000ca0      0x140 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .debug_ranges  0x00000de0       0x28 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+ .debug_ranges  0x00000e08       0xa8 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
 
-.debug_line     0x00000000     0x9a97
- .debug_line    0x00000000      0x5d6 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
- .debug_line    0x000005d6       0xfa CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
- .debug_line    0x000006d0      0x3c3 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
- .debug_line    0x00000a93       0x86 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
- .debug_line    0x00000b19      0x4d6 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
- .debug_line    0x00000fef      0x1e2 CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
- .debug_line    0x000011d1      0xa5c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
- .debug_line    0x00001c2d      0xcfe CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
- .debug_line    0x0000292b      0x2de libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
- .debug_line    0x00002c09      0x257 libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
- .debug_line    0x00002e60       0xfe libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
- .debug_line    0x00002f5e       0xb4 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
- .debug_line    0x00003012      0x40a libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
- .debug_line    0x0000341c       0x84 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
- .debug_line    0x000034a0       0xa6 libGENERATED_CONFIG_TARGET.a(startup.S.o)
- .debug_line    0x00003546      0x7a7 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
- .debug_line    0x00003ced      0x104 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
- .debug_line    0x00003df1      0x1e8 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
- .debug_line    0x00003fd9      0x1e5 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
- .debug_line    0x000041be      0x1f5 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
- .debug_line    0x000043b3     0x1320 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
- .debug_line    0x000056d3      0x7bd libGENERATED_SDK_TARGET.a(pins_driver.c.o)
- .debug_line    0x00005e90      0x47e libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
- .debug_line    0x0000630e      0x5df libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
- .debug_line    0x000068ed      0xa68 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .debug_line    0x00007355      0x7cc libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .debug_line    0x00007b21      0x412 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
- .debug_line    0x00007f33     0x1086 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .debug_line    0x00008fb9      0x3b8 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
- .debug_line    0x00009371      0x726 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+.debug_line     0x00000000     0xb185
+ .debug_line    0x00000000      0x671 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+ .debug_line    0x00000671       0xfa CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
+ .debug_line    0x0000076b      0x3c3 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+ .debug_line    0x00000b2e      0x575 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .debug_line    0x000010a3       0x86 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+ .debug_line    0x00001129      0x4d6 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+ .debug_line    0x000015ff      0x1e2 CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
+ .debug_line    0x000017e1      0xa5c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ .debug_line    0x0000223d      0xcfe CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ .debug_line    0x00002f3b      0xc96 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .debug_line    0x00003bd1      0x2de libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+ .debug_line    0x00003eaf      0x257 libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
+ .debug_line    0x00004106       0xfe libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
+ .debug_line    0x00004204       0xb4 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
+ .debug_line    0x000042b8      0x40a libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+ .debug_line    0x000046c2       0x84 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+ .debug_line    0x00004746       0xa6 libGENERATED_CONFIG_TARGET.a(startup.S.o)
+ .debug_line    0x000047ec      0x7a7 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+ .debug_line    0x00004f93      0x104 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+ .debug_line    0x00005097      0x1e8 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
+ .debug_line    0x0000527f      0x1e5 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
+ .debug_line    0x00005464      0x1eb libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
+ .debug_line    0x0000564f      0x1f5 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ .debug_line    0x00005844      0x25d libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+ .debug_line    0x00005aa1     0x1320 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+ .debug_line    0x00006dc1      0x7bd libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+ .debug_line    0x0000757e      0x47e libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+ .debug_line    0x000079fc      0x5df libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+ .debug_line    0x00007fdb      0xa68 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+ .debug_line    0x00008a43      0x7cc libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+ .debug_line    0x0000920f      0x412 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+ .debug_line    0x00009621     0x1086 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .debug_line    0x0000a6a7      0x3b8 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+ .debug_line    0x0000aa5f      0x726 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
 
-.debug_str      0x00000000     0x54cc
- .debug_str     0x00000000     0x18e9 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
-                               0x19df (size before relaxing)
- .debug_str     0x000018e9       0x73 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
+.debug_str      0x00000000     0x62f5
+ .debug_str     0x00000000     0x197c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+                               0x1a72 (size before relaxing)
+ .debug_str     0x0000197c       0x73 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
                                 0x1fe (size before relaxing)
- .debug_str     0x0000195c      0x365 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+ .debug_str     0x000019ef      0x365 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
                                 0x50b (size before relaxing)
- .debug_str     0x00001cc1       0x71 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+ .debug_str     0x00001d54      0xa11 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+                               0x10e9 (size before relaxing)
+ .debug_str     0x00002765       0x71 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
                                 0x1ed (size before relaxing)
- .debug_str     0x00001d32      0x2ad CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+ .debug_str     0x000027d6      0x2ad CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
                                 0x49d (size before relaxing)
- .debug_str     0x00001fdf       0x6f CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
+ .debug_str     0x00002a83       0x6f CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
                                 0x2b1 (size before relaxing)
- .debug_str     0x0000204e      0x433 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ .debug_str     0x00002af2      0x433 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
                                 0x639 (size before relaxing)
- .debug_str     0x00002481      0x524 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ .debug_str     0x00002f25      0x50a CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
                                 0x838 (size before relaxing)
- .debug_str     0x000029a5      0x21a libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+ .debug_str     0x0000342f      0x660 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+                                0xf12 (size before relaxing)
+ .debug_str     0x00003a8f      0x21a libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
                                0x15bd (size before relaxing)
- .debug_str     0x00002bbf       0x53 libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
+ .debug_str     0x00003ca9       0x53 libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
                                 0x5d3 (size before relaxing)
- .debug_str     0x00002c12       0x59 libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
+ .debug_str     0x00003cfc       0x59 libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
                                 0x1f4 (size before relaxing)
- .debug_str     0x00002c6b       0x62 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
+ .debug_str     0x00003d55       0x62 libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
                                  0xab (size before relaxing)
- .debug_str     0x00002ccd      0x1c0 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+ .debug_str     0x00003db7      0x1c0 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
                                 0x370 (size before relaxing)
- .debug_str     0x00002e8d       0x5d libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+ .debug_str     0x00003f77       0x5d libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
                                 0x143 (size before relaxing)
- .debug_str     0x00002eea       0x53 libGENERATED_CONFIG_TARGET.a(startup.S.o)
+ .debug_str     0x00003fd4       0x53 libGENERATED_CONFIG_TARGET.a(startup.S.o)
                                  0xaa (size before relaxing)
- .debug_str     0x00002f3d      0x356 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+ .debug_str     0x00004027      0x356 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
                                 0x508 (size before relaxing)
- .debug_str     0x00003293       0x8d libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+ .debug_str     0x0000437d       0x5c libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
                                 0x216 (size before relaxing)
- .debug_str     0x00003320      0x100 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
+ .debug_str     0x000043d9       0x57 libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
                                 0x2d7 (size before relaxing)
- .debug_str     0x00003420       0x56 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
+ .debug_str     0x00004430       0x56 libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
                                 0x2b6 (size before relaxing)
- .debug_str     0x00003476       0xe8 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ .debug_str     0x00004486       0x58 libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
+                                0x33a (size before relaxing)
+ .debug_str     0x000044de       0xe8 libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
                                 0x425 (size before relaxing)
- .debug_str     0x0000355e      0x6f1 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+ .debug_str     0x000045c6       0x91 libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
+                                0x49c (size before relaxing)
+ .debug_str     0x00004657      0x644 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
                                0x1c05 (size before relaxing)
- .debug_str     0x00003c4f      0x430 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+ .debug_str     0x00004c9b      0x430 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
                                0x143d (size before relaxing)
- .debug_str     0x0000407f       0x97 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+ .debug_str     0x000050cb       0x97 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
                                 0x683 (size before relaxing)
- .debug_str     0x00004116      0x27c libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+ .debug_str     0x00005162      0x251 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
                                 0x667 (size before relaxing)
- .debug_str     0x00004392      0x513 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+ .debug_str     0x000053b3      0x4d8 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
                                0x1639 (size before relaxing)
- .debug_str     0x000048a5      0x2aa libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+ .debug_str     0x0000588b      0x239 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
                                 0xfea (size before relaxing)
- .debug_str     0x00004b4f       0x7d libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+ .debug_str     0x00005ac4       0x7d libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
                                 0x399 (size before relaxing)
- .debug_str     0x00004bcc      0x5ca libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .debug_str     0x00005b41      0x47e libGENERATED_SDK_TARGET.a(flash_driver.c.o)
                                0x155b (size before relaxing)
- .debug_str     0x00005196      0x121 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+ .debug_str     0x00005fbf      0x121 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
                                 0x32e (size before relaxing)
- .debug_str     0x000052b7      0x215 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+ .debug_str     0x000060e0      0x215 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
                                0x106f (size before relaxing)
 
 .comment        0x00000000       0x49
@@ -1479,11 +1697,13 @@ LOAD linker stubs
                                  0x4a (size before relaxing)
  .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
  .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+ .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
  .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
  .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
  .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
  .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
  .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ .comment       0x00000049       0x4a CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
  .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
  .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
  .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
@@ -1493,7 +1713,9 @@ LOAD linker stubs
  .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
  .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
  .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
+ .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
  .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+ .comment       0x00000049       0x4a libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
  .comment       0x00000049       0x4a libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
  .comment       0x00000049       0x4a libGENERATED_SDK_TARGET.a(pins_driver.c.o)
  .comment       0x00000049       0x4a libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
@@ -1514,103 +1736,127 @@ LOAD linker stubs
  .ARM.attributes
                 0x00000058       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
  .ARM.attributes
-                0x00000084       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+                0x00000084       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
  .ARM.attributes
-                0x000000b0       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+                0x000000b0       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
  .ARM.attributes
-                0x000000dc       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
+                0x000000dc       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
  .ARM.attributes
-                0x00000108       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+                0x00000108       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/board/stktst_config.c.o
  .ARM.attributes
-                0x00000134       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+                0x00000134       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
  .ARM.attributes
-                0x00000160       0x2c libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
+                0x00000160       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
  .ARM.attributes
-                0x0000018c       0x2c libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
+                0x0000018c       0x2c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
  .ARM.attributes
-                0x000001b8       0x2c libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
+                0x000001b8       0x2c libGENERATED_CONFIG_TARGET.a(clock_config.c.o)
  .ARM.attributes
-                0x000001e4       0x1c libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
+                0x000001e4       0x2c libGENERATED_CONFIG_TARGET.a(pin_mux.c.o)
  .ARM.attributes
-                0x00000200       0x2c libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+                0x00000210       0x2c libGENERATED_CONFIG_TARGET.a(clktst_config.c.o)
  .ARM.attributes
-                0x0000022c       0x2c libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+                0x0000023c       0x1c libGENERATED_CONFIG_TARGET.a(RamInit0.S.o)
  .ARM.attributes
-                0x00000258       0x1b libGENERATED_CONFIG_TARGET.a(startup.S.o)
+                0x00000258       0x2c libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
  .ARM.attributes
-                0x00000273       0x1c libGENERATED_CONFIG_TARGET.a(vector.S.o)
+                0x00000284       0x2c libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
  .ARM.attributes
-                0x0000028f       0x2c libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+                0x000002b0       0x1b libGENERATED_CONFIG_TARGET.a(startup.S.o)
  .ARM.attributes
-                0x000002bb       0x2c libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+                0x000002cb       0x1c libGENERATED_CONFIG_TARGET.a(vector.S.o)
  .ARM.attributes
-                0x000002e7       0x2c libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
+                0x000002e7       0x2c libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
  .ARM.attributes
-                0x00000313       0x2c libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
+                0x00000313       0x2c libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
  .ARM.attributes
-                0x0000033f       0x2c libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
+                0x0000033f       0x2c libGENERATED_CONFIG_TARGET.a(ptmr_config.c.o)
  .ARM.attributes
-                0x0000036b       0x2c libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+                0x0000036b       0x2c libGENERATED_CONFIG_TARGET.a(crc_config.c.o)
  .ARM.attributes
-                0x00000397       0x2c libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+                0x00000397       0x2c libGENERATED_CONFIG_TARGET.a(flash_config.c.o)
  .ARM.attributes
-                0x000003c3       0x2c libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+                0x000003c3       0x2c libGENERATED_CONFIG_TARGET.a(crctst_config.c.o)
  .ARM.attributes
-                0x000003ef       0x2c libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+                0x000003ef       0x2c libGENERATED_CONFIG_TARGET.a(flstst_config.c.o)
  .ARM.attributes
-                0x0000041b       0x2c libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+                0x0000041b       0x2c libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
  .ARM.attributes
-                0x00000447       0x2c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+                0x00000447       0x2c libGENERATED_SDK_TARGET.a(pins_driver.c.o)
  .ARM.attributes
-                0x00000473       0x2c libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+                0x00000473       0x2c libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
  .ARM.attributes
-                0x0000049f       0x2c libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+                0x0000049f       0x2c libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
  .ARM.attributes
-                0x000004cb       0x2c libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+                0x000004cb       0x2c libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
  .ARM.attributes
-                0x000004f7       0x2c libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+                0x000004f7       0x2c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
  .ARM.attributes
-                0x00000523       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+                0x00000523       0x2c libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
  .ARM.attributes
-                0x00000541       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+                0x0000054f       0x2c libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .ARM.attributes
+                0x0000057b       0x2c libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+ .ARM.attributes
+                0x000005a7       0x2c libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+ .ARM.attributes
+                0x000005d3       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .ARM.attributes
+                0x000005f1       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_dvmd_tls.o)
+ .ARM.attributes
+                0x0000060f       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_aeabi_uldivmod.o)
+ .ARM.attributes
+                0x0000062d       0x2c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .ARM.attributes
+                0x00000659       0x2c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
+ .ARM.attributes
+                0x00000685       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzdi2.o)
+ .ARM.attributes
+                0x000006a3       0x1e c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_clzsi2.o)
 
-.debug_frame    0x00000000     0x1240
- .debug_frame   0x00000000       0x40 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
- .debug_frame   0x00000040       0x28 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
- .debug_frame   0x00000068       0x3c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
- .debug_frame   0x000000a4       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
- .debug_frame   0x000000c4       0x98 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
- .debug_frame   0x0000015c       0x9c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
- .debug_frame   0x000001f8      0x1cc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
- .debug_frame   0x000003c4       0x38 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
- .debug_frame   0x000003fc       0x20 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
- .debug_frame   0x0000041c      0x3a4 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
- .debug_frame   0x000007c0       0x28 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
- .debug_frame   0x000007e8      0x14c libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
- .debug_frame   0x00000934      0x184 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
- .debug_frame   0x00000ab8       0x3c libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
- .debug_frame   0x00000af4       0xc4 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
- .debug_frame   0x00000bb8      0x1a4 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .debug_frame   0x00000d5c      0x10c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .debug_frame   0x00000e68       0x30 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
- .debug_frame   0x00000e98      0x23c libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .debug_frame   0x000010d4       0x58 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
- .debug_frame   0x0000112c       0xf4 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
- .debug_frame   0x00001220       0x20 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+.debug_frame    0x00000000     0x155c
+ .debug_frame   0x00000000       0x58 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/main.c.o
+ .debug_frame   0x00000058       0x28 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/clktst_app.c.o
+ .debug_frame   0x00000080       0x3c CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
+ .debug_frame   0x000000bc       0xb0 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .debug_frame   0x0000016c       0x20 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/stktst_app.c.o
+ .debug_frame   0x0000018c       0x98 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+ .debug_frame   0x00000224       0x9c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ .debug_frame   0x000002c0      0x1cc CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ .debug_frame   0x0000048c      0x1e4 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .debug_frame   0x00000670       0x38 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+ .debug_frame   0x000006a8       0x20 libGENERATED_CONFIG_TARGET.a(RamInit2.c.o)
+ .debug_frame   0x000006c8      0x3a4 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+ .debug_frame   0x00000a6c       0x28 libGENERATED_CONFIG_TARGET.a(interrupt_config.c.o)
+ .debug_frame   0x00000a94      0x14c libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+ .debug_frame   0x00000be0      0x184 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+ .debug_frame   0x00000d64       0x3c libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+ .debug_frame   0x00000da0       0xc4 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+ .debug_frame   0x00000e64      0x1a4 libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+ .debug_frame   0x00001008      0x10c libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+ .debug_frame   0x00001114       0x30 libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+ .debug_frame   0x00001144      0x23c libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .debug_frame   0x00001380       0x58 libGENERATED_SDK_TARGET.a(system_YTM32B1LE1.c.o)
+ .debug_frame   0x000013d8       0xf4 libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+ .debug_frame   0x000014cc       0x20 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivsi3.o)
+ .debug_frame   0x000014ec       0x34 c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_muldi3.o)
+ .debug_frame   0x00001520       0x3c c:/users/ytmicro/appdata/roaming/yt_config_tool/gcc-arm-none-eabi-10.3-2021.10/bin/../lib/gcc/arm-none-eabi/10.3.1/thumb/v6-m/nofp\libgcc.a(_udivmoddi4.o)
 
-.debug_loc      0x00000000     0x78d3
+.debug_loc      0x00000000     0x83dc
  .debug_loc     0x00000000       0x2f CMakeFiles/LE1_Safetytst_demo.elf.dir/app/crctst_app.c.o
- .debug_loc     0x0000002f      0x43c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
- .debug_loc     0x0000046b      0x9a6 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
- .debug_loc     0x00000e11      0xe24 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
- .debug_loc     0x00001c35      0x218 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
- .debug_loc     0x00001e4d       0x38 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
- .debug_loc     0x00001e85     0x1b56 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
- .debug_loc     0x000039db      0xa93 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
- .debug_loc     0x0000446e      0x283 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
- .debug_loc     0x000046f1      0x308 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
- .debug_loc     0x000049f9      0xd2a libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
- .debug_loc     0x00005723      0x904 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
- .debug_loc     0x00006027      0x35b libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
- .debug_loc     0x00006382     0x11b6 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
- .debug_loc     0x00007538      0x39b libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)
+ .debug_loc     0x0000002f       0x75 CMakeFiles/LE1_Safetytst_demo.elf.dir/app/flstst_app.c.o
+ .debug_loc     0x000000a4      0x43c CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/stktst/StkTst.c.o
+ .debug_loc     0x000004e0      0x9a6 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/clktst/clktst.c.o
+ .debug_loc     0x00000e86      0xe24 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/crctst/crctst.c.o
+ .debug_loc     0x00001caa      0xa94 CMakeFiles/LE1_Safetytst_demo.elf.dir/middleware/SafLib/src/flstst/flstst.c.o
+ .debug_loc     0x0000273e      0x218 libGENERATED_CONFIG_TARGET.a(RamInit1.c.o)
+ .debug_loc     0x00002956       0x38 libGENERATED_CONFIG_TARGET.a(vector_table_copy.c.o)
+ .debug_loc     0x0000298e     0x1b56 libGENERATED_SDK_TARGET.a(clock_YTM32B1Lx.c.o)
+ .debug_loc     0x000044e4      0xa93 libGENERATED_SDK_TARGET.a(pins_driver.c.o)
+ .debug_loc     0x00004f77      0x283 libGENERATED_SDK_TARGET.a(pins_port_hw_access.c.o)
+ .debug_loc     0x000051fa      0x308 libGENERATED_SDK_TARGET.a(interrupt_manager.c.o)
+ .debug_loc     0x00005502      0xd2a libGENERATED_SDK_TARGET.a(ptmr_driver.c.o)
+ .debug_loc     0x0000622c      0x904 libGENERATED_SDK_TARGET.a(crc_driver.c.o)
+ .debug_loc     0x00006b30      0x35b libGENERATED_SDK_TARGET.a(crc_hw_access.c.o)
+ .debug_loc     0x00006e8b     0x11b6 libGENERATED_SDK_TARGET.a(flash_driver.c.o)
+ .debug_loc     0x00008041      0x39b libGENERATED_SDK_TARGET.a(osif_baremetal.c.o)

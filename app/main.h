@@ -21,12 +21,13 @@ extern "C" {
 #include "clktst_app.h"
 #include "crctst_app.h"
 #include "ecctst_app.h"
+#include "flstst_app.h"
 
 /*==================================================================================================
  *                              GLOBAL VARIABLE DECLARATIONS
 ==================================================================================================*/
 extern status_t status;
-
+extern void ptmr0_interrupt_isr(void);
 #ifdef __cplusplus
 }
 #endif

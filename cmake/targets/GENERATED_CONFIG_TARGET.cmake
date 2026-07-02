@@ -20,6 +20,7 @@ set(sources
     ${PROJ_DIR}/board/clktst_config.c
     ${PROJ_DIR}/board/crctst_config.c
     ${PROJ_DIR}/board/ecctst_config.c
+    ${PROJ_DIR}/board/flstst_config.c
 )
 set(includes
     ${PROJ_DIR}/board
@@ -27,6 +28,7 @@ set(includes
     ${PROJ_DIR}/middleware/SafLib/inc/stktst
     ${PROJ_DIR}/middleware/SafLib/inc/crctst
     ${PROJ_DIR}/middleware/SafLib/inc/ecctst
+    ${PROJ_DIR}/middleware/SafLib/inc/flstst
 )
 set(priIncludes
 )

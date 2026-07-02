@@ -44,6 +44,12 @@ static void Board_Init(void);
 
 /* Private user code ---------------------------------------------------------*/
 /* USER CODE BEGIN 0 */
+void ptmr0_interrupt_isr(void)
+{
+    FlsTst_TimerIsr();
+    pTMR0->CH[0].TFR = pTMR_CH_TFR_TIF_MASK;
+}
+
 void Safety_Init(void)
 {
     /* Initialize stack overflow detection. */
@@ -54,6 +60,8 @@ void Safety_Init(void)
     CrcTst_Init(NULL);
     /* Initialize ECC test. */
     // EccTst_Init(NULL);
+    /* Initialize Flash test. */
+    FlsTst_Init(NULL);
 }
 /* USER CODE END 0 */
 
@@ -81,6 +89,13 @@ int main(void)
     StkTst_MainFunction();
     DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
 
+    /* Run FLS inject test. */
+    FlsTst_WriteSignature();
+    FlsTst_RunInjectTest();
+
+    /* Init timer for FLS foreground test. */
+    FlsTst_InitTimer();
+
     /* USER CODE END 2 */
 
     /* Infinite loop */
@@ -98,7 +113,10 @@ int main(void)
         }
         /* Run CRC background test. */
         Mcal_TestCrc();
-        
+
+        /* FLS background test processing. */
+        FlsTst_ProcessBgnd();
+
     }
     /* USER CODE END 3 */
 }

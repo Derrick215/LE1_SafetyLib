@@ -1,0 +1,449 @@
+{
+	"archive" : {},
+	"artifacts" : 
+	[
+		{
+			"path" : "libGENERATED_SDK_TARGET.a"
+		}
+	],
+	"backtrace" : 3,
+	"backtraceGraph" : 
+	{
+		"commands" : 
+		[
+			"add_library",
+			"include",
+			"target_compile_options",
+			"compilerSpecificCompileOptions",
+			"configcore",
+			"target_compile_definitions",
+			"target_include_directories",
+			"target_link_libraries"
+		],
+		"files" : 
+		[
+			"cmake/targets/GENERATED_SDK_TARGET.cmake",
+			"CMakeLists.txt",
+			"cmake/Toolchain/GCC.cmake",
+			"cmake/configCore.cmake"
+		],
+		"nodes" : 
+		[
+			{
+				"file" : 1
+			},
+			{
+				"command" : 1,
+				"file" : 1,
+				"line" : 18,
+				"parent" : 0
+			},
+			{
+				"file" : 0,
+				"parent" : 1
+			},
+			{
+				"command" : 0,
+				"file" : 0,
+				"line" : 37,
+				"parent" : 2
+			},
+			{
+				"command" : 4,
+				"file" : 0,
+				"line" : 43,
+				"parent" : 2
+			},
+			{
+				"command" : 3,
+				"file" : 3,
+				"line" : 284,
+				"parent" : 4
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 16,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 20,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 30,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 2,
+				"line" : 33,
+				"parent" : 5
+			},
+			{
+				"command" : 2,
+				"file" : 0,
+				"line" : 49,
+				"parent" : 2
+			},
+			{
+				"command" : 5,
+				"file" : 3,
+				"line" : 247,
+				"parent" : 4
+			},
+			{
+				"command" : 5,
+				"file" : 3,
+				"line" : 237,
+				"parent" : 4
+			},
+			{
+				"command" : 5,
+				"file" : 3,
+				"line" : 236,
+				"parent" : 4
+			},
+			{
+				"command" : 5,
+				"file" : 0,
+				"line" : 45,
+				"parent" : 2
+			},
+			{
+				"command" : 6,
+				"file" : 0,
+				"line" : 39,
+				"parent" : 2
+			},
+			{
+				"command" : 7,
+				"file" : 0,
+				"line" : 55,
+				"parent" : 2
+			}
+		]
+	},
+	"compileGroups" : 
+	[
+		{
+			"compileCommandFragments" : 
+			[
+				{
+					"fragment" : "-mcpu=cortex-m0plus -g"
+				},
+				{
+					"backtrace" : 6,
+					"fragment" : "-mlittle-endian"
+				},
+				{
+					"backtrace" : 7,
+					"fragment" : "-mthumb"
+				},
+				{
+					"backtrace" : 8,
+					"fragment" : "-specs=nosys.specs"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wall"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Werror=all"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=comment"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-g"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-O1"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-ffunction-sections"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-fdata-sections"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=unused-variable"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=unused-parameter"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=unused-function"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=unused-but-set-variable"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=unused-result"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=maybe-uninitialized"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=sign-compare"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=strict-aliasing"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=unknown-pragmas"
+				},
+				{
+					"backtrace" : 9,
+					"fragment" : "-Wno-error=format"
+				},
+				{
+					"backtrace" : 10,
+					"fragment" : "-fdiagnostics-color=always"
+				}
+			],
+			"defines" : 
+			[
+				{
+					"backtrace" : 11,
+					"define" : "ARMCM0"
+				},
+				{
+					"backtrace" : 12,
+					"define" : "ARMCM0P"
+				},
+				{
+					"backtrace" : 13,
+					"define" : "CORTEXM"
+				},
+				{
+					"backtrace" : 14,
+					"define" : "CPU_YTM32B1LE1"
+				},
+				{
+					"backtrace" : 14,
+					"define" : "YTM32B1LE1"
+				}
+			],
+			"includes" : 
+			[
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/drivers/src/clock/YTM32B1Lx"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/drivers/src/pins"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/drivers/src/ptmr"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/drivers/src/crc"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/drivers/src/wdg"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/drivers/src/flash"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/drivers/inc"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/devices/common"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/devices"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/devices/YTM32B1LE1/include"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/platform/devices/YTM32B1LE1/startup"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/CMSIS/Core/Include"
+				},
+				{
+					"backtrace" : 15,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/rtos/osif"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/board"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/middleware/SafLib/inc/clktst"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/middleware/SafLib/inc/stktst"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/middleware/SafLib/inc/crctst"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/middleware/SafLib/inc/ecctst"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/middleware/SafLib/inc/flstst"
+				}
+			],
+			"language" : "C",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			]
+		}
+	],
+	"id" : "GENERATED_SDK_TARGET::@6890427a1f51a3e7e1df",
+	"name" : "GENERATED_SDK_TARGET",
+	"nameOnDisk" : "libGENERATED_SDK_TARGET.a",
+	"paths" : 
+	{
+		"build" : ".",
+		"source" : "."
+	},
+	"sourceGroups" : 
+	[
+		{
+			"name" : "Source Files",
+			"sourceIndexes" : 
+			[
+				0,
+				1,
+				2,
+				3,
+				4,
+				5,
+				6,
+				7,
+				8,
+				9,
+				10,
+				11
+			]
+		}
+	],
+	"sources" : 
+	[
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/clock/YTM32B1Lx/clock_YTM32B1Lx.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/pins/pins_driver.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/pins/pins_port_hw_access.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/interrupt/interrupt_manager.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/ptmr/ptmr_driver.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/crc/crc_driver.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/crc/crc_hw_access.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/wdg/wdg_driver.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/wdg/wdg_hw_access.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/drivers/src/flash/flash_driver.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "platform/devices/YTM32B1LE1/startup/system_YTM32B1LE1.c",
+			"sourceGroupIndex" : 0
+		},
+		{
+			"backtrace" : 3,
+			"compileGroupIndex" : 0,
+			"path" : "rtos/osif/osif_baremetal.c",
+			"sourceGroupIndex" : 0
+		}
+	],
+	"type" : "STATIC_LIBRARY"
+}

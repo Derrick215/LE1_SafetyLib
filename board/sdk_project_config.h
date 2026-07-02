@@ -26,6 +26,8 @@
 #include "crctst_define.h"
 #include "ecctst_config.h"
 #include "ecctst_config_define.h"
+#include "flstst_config.h"
+#include "flstst_config_define.h"
 
 
 #endif

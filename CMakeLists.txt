@@ -45,7 +45,9 @@ target_include_directories(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/
 target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/ecctst/ecctst.c)
 target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/ecctst/ecctst_fls.c)
 target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/ecctst/ecctst_ram.c)
-# clktst_config.c, crctst_config.c, ecctst_config.c already included in GENERATED_CONFIG_TARGET
+target_include_directories(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/inc/flstst)
+target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/flstst/flstst.c)
+# clktst_config.c, crctst_config.c, ecctst_config.c, flstst_config.c already included in GENERATED_CONFIG_TARGET
 # USER CODE END add_executable
 
 configcore(${project_elf} ${CMAKE_SOURCE_DIR})
