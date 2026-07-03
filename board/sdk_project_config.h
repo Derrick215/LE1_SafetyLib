@@ -28,6 +28,8 @@
 #include "ecctst_config_define.h"
 #include "flstst_config.h"
 #include "flstst_config_define.h"
+#include "ramtst_config.h"
+#include "ramtst_config_defines.h"
 
 
 #endif

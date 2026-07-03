@@ -29,6 +29,7 @@ set(includes
     ${PROJ_DIR}/middleware/SafLib/inc/crctst
     ${PROJ_DIR}/middleware/SafLib/inc/ecctst
     ${PROJ_DIR}/middleware/SafLib/inc/flstst
+    ${PROJ_DIR}/middleware/SafLib/inc/ramtst
 )
 set(priIncludes
 )

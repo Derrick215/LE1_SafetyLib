@@ -187,6 +187,21 @@ return (EFM->ECCERR_ADDR);
 
 ---
 
+### 6. ramtst (RAM March 测试)
+
+**差异：无**
+
+RAM 测试通过汇编实现的 March 算法遍历 SRAM 全地址空间，写入测试模式并回读验证。所有操作纯 CPU/汇编层面，不依赖任何特定外设：
+
+- **RCU 寄存器** `RCU->RSSR` / `RCU_RSSR_POR_BOR_MASK`：LE0/LE1 完全一致
+- **SRAM 地址范围** 0x20000000–0x20003FFF (16KB)：LE0/LE1 相同
+- **汇编指令** 全部为标准 Thumb 指令（`ADD`, `LSL`, `LDR`, `STR`, `CMP` 等）
+- **宏定义** `.global`, `.section`, `.type` 等链接器指令通用
+
+所有文件（包括 `ramtst_asm.S`）可直接复制，无需任何修改。
+
+---
+
 ## 通用移植规则
 
 ### 规则 1：始终使用 `device_registers.h`
@@ -234,6 +249,9 @@ return (EFM->ECCERR_ADDR);
 | `board/ecctst_config.c` | 同 | 否 |
 | `middleware/SafLib/src/flstst/flstst.c` | 同 | 是 (1处) |
 | `board/flstst_config.c` | 同 | 否 |
+| `middleware/SafLib/src/ramtst/ramtst.c` | 同 | 否 |
+| `middleware/SafLib/src/ramtst/ramtst_asm.S` | 同 | 否 |
+| `board/ramtst_config.h` / `_defines.h` | 同 | 否 |
 | `app/main.c` | 同 | 是 (添加 Init/MainFunction 调用) |
 | `CMakeLists.txt` | 同 | 是 (添加源文件和 include) |
 | `cmake/targets/GENERATED_CONFIG_TARGET.cmake` | 同 | 是 (添加源和 include) |

@@ -73,6 +73,9 @@ void Safety_Init(void)
 int main(void)
 {
     /* USER CODE BEGIN 1 */
+    /* Run RAM test on power-on reset (destroys and restores all RAM). */
+    RamTst_RunStartupTest();
+
     Safety_Init();
     /* Run clock test. */
     ClkTst_RunTest();
@@ -110,6 +113,7 @@ int main(void)
         {
             StkTst_MainFunction();
             DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
+            GPIOD -> PTOR = 1 << 0;
         }
         /* Run CRC background test. */
         Mcal_TestCrc();

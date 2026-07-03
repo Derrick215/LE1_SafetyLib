@@ -22,6 +22,7 @@ extern "C" {
 #include "crctst_app.h"
 #include "ecctst_app.h"
 #include "flstst_app.h"
+#include "ramtst_app.h"
 
 /*==================================================================================================
  *                              GLOBAL VARIABLE DECLARATIONS
