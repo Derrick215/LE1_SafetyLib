@@ -1174,9 +1174,9 @@
               "name": "IVT",
               "level": 1,
               "id": "2315c9ba-7031-4f64-a7ef-e6879fd98618",
-              "size": "192",
+              "size": "1024",
               "order": 0,
-              "startAddress": 0,
+              "startAddress": "0x0",
               "isFlash": true,
               "boundary": "UPPER",
               "x": 200,
@@ -1227,9 +1227,9 @@
               "name": "TEXT",
               "level": 1,
               "id": "5dacd8b2-a943-4507-a9df-17ddcbbd07d5",
-              "size": "0x1FF40",
+              "size": "0x1FC00",
               "order": 2,
-              "startAddress": 192,
+              "startAddress": "0x400",
               "isFlash": true,
               "boundary": "UPPER",
               "x": 200,
@@ -1687,7 +1687,7 @@
                           "startAddress": "",
                           "flags": "NULL",
                           "isFlash": false,
-                          "x": 1050,
+                          "x": 1060,
                           "y": 470
                         }
                       ]
@@ -1699,7 +1699,7 @@
           ]
         }
       ],
-      "updateTime": 1782897232919,
+      "updateTime": 1783046501300,
       "lock": false,
       "type": "driver"
     },

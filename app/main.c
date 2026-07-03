@@ -35,6 +35,7 @@ uint32_t TickCnt = 0U;
 /* Private variables ---------------------------------------------------------*/
 /* USER CODE BEGIN PV */
 status_t status = STATUS_SUCCESS;
+volatile bool g_Flag_500ms = false;  /* Set by ISR every 500ms */
 /* USER CODE END PV */
 
 /* Private function declare --------------------------------------------------*/
@@ -46,8 +47,20 @@ static void Board_Init(void);
 /* USER CODE BEGIN 0 */
 void ptmr0_interrupt_isr(void)
 {
+    static uint32_t s_Cnt500ms = 0U;
+
     FlsTst_TimerIsr();
+
+    /* 100us time base -> 500ms period */
+    s_Cnt500ms++;
+    if (s_Cnt500ms >= 5U)
+    {
+        s_Cnt500ms = 0U;
+        g_Flag_500ms = true;
+    }
+
     pTMR0->CH[0].TFR = pTMR_CH_TFR_TIF_MASK;
+    
 }
 
 void Safety_Init(void)
@@ -62,6 +75,58 @@ void Safety_Init(void)
     // EccTst_Init(NULL);
     /* Initialize Flash test. */
     FlsTst_Init(NULL);
+}
+
+void Safety_Task(void)
+{
+    /* Run watchdog test. On first boot after POR, this triggers a WDG reset.
+     * On subsequent boots, it verifies the previous test passed. */
+    WdgTst_RunTest();
+
+    /* Run core test (CPU register/ALU/memory integrity). */
+    CorTst_RunStartupTest();
+
+    /* Run ECC test. */
+    // EccTst_RunTest();
+
+    /* Inject stack fault and verify detection. */
+    DEV_ASSERT(StkTst_InjectFault() == true);
+    StkTst_MainFunction();
+    DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
+
+    /* Run FLS inject test. */
+    FlsTst_WriteSignature();
+    FlsTst_RunInjectTest();
+
+    /* Init timer for FLS foreground test. */
+    FlsTst_InitTimer();
+}
+
+void Safety_Task_Run(void)
+{
+    TickCnt++;
+    /* 500ms periodic task */
+    if (g_Flag_500ms)
+    {
+        g_Flag_500ms = false;
+        /* TODO: add your 500ms task code here */
+        GPIOD -> PTOR = 1 << 0;
+    }
+
+    /* Periodically run stack overflow monitoring. */
+    if (0U == (TickCnt % 100U))
+    {
+        StkTst_MainFunction();
+        DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
+        /* Run one atomic core test (cycles through all tests). */
+        CorTst_RunRuntimeTest();
+        
+    }
+    /* Run CRC background test. */
+    Mcal_TestCrc();
+
+    /* FLS background test processing. */
+    FlsTst_ProcessBgnd();
 }
 /* USER CODE END 0 */
 
@@ -82,44 +147,17 @@ int main(void)
     /* USER CODE END 1 */ 
     Board_Init();
     /* USER CODE BEGIN 2 */
-    
-    
-    /* Run ECC test. */
-    // EccTst_RunTest();
-
-    /* Inject stack fault and verify detection. */
-    DEV_ASSERT(StkTst_InjectFault() == true);
-    StkTst_MainFunction();
-    DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
-
-    /* Run FLS inject test. */
-    FlsTst_WriteSignature();
-    FlsTst_RunInjectTest();
-
-    /* Init timer for FLS foreground test. */
-    FlsTst_InitTimer();
-
+    Safety_Task();
     /* USER CODE END 2 */
 
     /* Infinite loop */
     /* USER CODE BEGIN WHILE */
     while (1)
     {
+        Safety_Task_Run();
         /* USER CODE END WHILE */
         /* USER CODE BEGIN 3 */
-        TickCnt++;
-        /* Periodically run stack overflow monitoring. */
-        if (0U == (TickCnt % 100U))
-        {
-            StkTst_MainFunction();
-            DEV_ASSERT(StkTst_GetResult() == STKTST_RESULT_OK);
-            GPIOD -> PTOR = 1 << 0;
-        }
-        /* Run CRC background test. */
-        Mcal_TestCrc();
-
-        /* FLS background test processing. */
-        FlsTst_ProcessBgnd();
+        
 
     }
     /* USER CODE END 3 */

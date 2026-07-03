@@ -21,15 +21,6 @@
 #include "crc_config.h"
 #include "wdg_config.h"
 #include "flash_config.h"
-#include "clktst_config.h"
-#include "crctst_config.h"
-#include "crctst_define.h"
-#include "ecctst_config.h"
-#include "ecctst_config_define.h"
-#include "flstst_config.h"
-#include "flstst_config_define.h"
-#include "ramtst_config.h"
-#include "ramtst_config_defines.h"
 
 
 #endif

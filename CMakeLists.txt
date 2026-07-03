@@ -50,7 +50,17 @@ target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/flstst/f
 target_include_directories(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/inc/ramtst)
 target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/ramtst/ramtst.c)
 target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/ramtst/ramtst_asm.S)
-# clktst_config.c, crctst_config.c, ecctst_config.c, flstst_config.c already included in GENERATED_CONFIG_TARGET
+target_include_directories(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/inc/wdgtst)
+target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/wdgtst/wdgtst.c)
+target_include_directories(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/inc/cortst)
+target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/cortst/cortst.c)
+target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/cortst/m0_cst_data.c)
+target_sources(${project_elf} PRIVATE ${PROJ_DIR}/middleware/SafLib/src/cortst/m0_cst_test_shell.c)
+file(GLOB cortst_asm_sources "${PROJ_DIR}/middleware/SafLib/src/cortst/asm/*.S" "${PROJ_DIR}/middleware/SafLib/src/cortst/asm/core_tests/*.S")
+foreach(asm_src ${cortst_asm_sources})
+    target_sources(${project_elf} PRIVATE ${asm_src})
+endforeach()
+# clktst_config.c, crctst_config.c, ecctst_config.c, flstst_config.c, wdgtst_config.c already included in GENERATED_CONFIG_TARGET
 # USER CODE END add_executable
 
 configcore(${project_elf} ${CMAKE_SOURCE_DIR})

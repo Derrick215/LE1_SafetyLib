@@ -325,6 +325,14 @@
 				{
 					"backtrace" : 16,
 					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/middleware/SafLib/inc/ramtst"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/middleware/SafLib/inc/wdgtst"
+				},
+				{
+					"backtrace" : 16,
+					"path" : "C:/Users/ytmicro/Desktop/demo/demo/LE0/1_2_0/Safetytst_demo/SAFETY/middleware/SafLib/inc/cortst"
 				}
 			],
 			"language" : "C",
