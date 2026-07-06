@@ -90,6 +90,34 @@ void EccTst_Lld_Ram_EccErrIrqProcess(void)
   EMU0->ERIF = 0x00010001U; /*< clear the EMU flag*/
 }
 
+/*!
+ * @brief Initialize the EMU peripheral registers to their reset values.
+ */
+void EMU_Init(EMU_Type *const base)
+{
+    uint8_t idx = 0U;
+    base->EIGCR = 0x00000000U;
+    base->EICHCR = 0x00000000U;
+#if (EMU_EICHD_COUNT > 1U)
+    for (idx = 0; idx < EMU_EICHD_COUNT; idx++)
+#endif
+    {
+        base->EICHD[idx].CHKBIT = 0x00000000U;
+#if defined(FEATURE_EMU_SUPPORT_64BIT_INJECTION) && (FEATURE_EMU_SUPPORT_64BIT_INJECTION == 1U)
+        base->EICHD[idx].DATAL = 0x00000000U;
+        base->EICHD[idx].DATAH = 0x00000000U;
+#else
+        base->EICHD[idx].DATA = 0x00000000U;
+#endif /* FEATURE_EMU_SUPPORT_64BIT_INJECTION */
+        base->EICHD[idx].ADDR = 0x00000000U;
+
+        base->ERINFO[idx].CNT = 0x00000000U;
+    }
+
+    base->ERIE = 0x00000000U;
+    base->ERIF = 0xFFFFFFFFU;
+}
+
 /*FUNCTION**********************************************************************
  *
  * Function Name : EccTst_Lld_Ram_Init
@@ -101,6 +129,8 @@ bool EccTst_Lld_Ram_Init(RamEcc_ConfigType const *RamEccTstConfigPtr)
 
   DEV_ASSERT(RamEccTstConfigPtr != NULL);
 
+  EMU_Init(EMU0);
+
   bool ret = true;
 
   if (RamEcc_Status.TestStatus != RAMECC_UNINIT)
@@ -110,7 +140,7 @@ bool EccTst_Lld_Ram_Init(RamEcc_ConfigType const *RamEccTstConfigPtr)
   else
   {
     EMU0->EICHD[0].ADDR = RamEccTstConfigPtr->InjectAddress;
-    EMU0->ERIF = 0x00010001U; /*< clear the EMU flag*/
+    // EMU0->ERIF = 0x00010001U; /*< clear the EMU flag*/
 
     if (RamEccTstConfigPtr->InjectDataEnable == true)
     {
@@ -133,7 +163,7 @@ bool EccTst_Lld_Ram_Init(RamEcc_ConfigType const *RamEccTstConfigPtr)
       INT_SYS_DisableIRQ(EMU0_IRQn);
     }
     EMU0->EICHCR = 0x00000001U; /*< enable the EMU inject*/
-    EMU0->EIGCR = 0x00000001U; /*< enable the EMU global control*/
+    EMU0->EIGCR = 0x89ABCDEFU; /*< enable the EMU global control*/
     RamEcc_ConfigPtr = RamEccTstConfigPtr;
     RamEcc_Status.TestStatus = RAMECC_INIT;
   }

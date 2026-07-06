@@ -45,6 +45,7 @@ static void FlsEcc_SetFDBERR(void) __attribute__((section(".code_ram"),noinline)
 static void FlsEcc_ClearFDBERR(void) __attribute__((section(".code_ram"),noinline)) ;
 static void EccTst_Lld_Fls_TestInject(uint32_t TestAddr) __attribute__((section(".code_ram"),noinline)) ;
 void EFM_Ecc_IRQHandler(void) __attribute__((section(".code_ram"),noinline)) ;
+void FLASH_ECC_Fault_Handler(void) __attribute__((section(".code_ram"),noinline)) ;
 /*==================================================================================================
  *                                       LOCAL FUNCTIONS
 ==================================================================================================*/
@@ -188,9 +189,9 @@ static void EccTst_Lld_Fls_TestBlock(uint8_t BlockIndex)
 
     if(false == FlsEcc_ConfigPtr->ErrIntcEnable)
     {
-        FlsEcc_Result.TwoBitTestResult[FlsEcc_Status.RunningBlockIndex] = \
-                EccTst_Lld_Fls_ResultCheck(FlsEcc_ConfigPtr->TestBlockPtr[BlockIndex].TwoBitTestAddr);
-        FlsEcc_ClearTwoBitEccErrFlag();
+        // FlsEcc_Result.TwoBitTestResult[FlsEcc_Status.RunningBlockIndex] = \
+        //         EccTst_Lld_Fls_ResultCheck(FlsEcc_ConfigPtr->TestBlockPtr[BlockIndex].TwoBitTestAddr);
+        // FlsEcc_ClearTwoBitEccErrFlag();
     }
     else
     {
@@ -274,6 +275,21 @@ bool EccTst_Lld_Fls_Init(FlsEcc_ConfigType const * FlsEccTstConfigPtr)
     return ret;
 }
 
+void FLASH_ECC_Fault_Handler(void)
+{
+    EFM->ERR_INJECT_CTRL = 0x00000000U;
+    if(true == FlsEcc_GetTwoBitEccErrFlag())
+    {
+        SCB->CCR = SCB_CCR_STKALIGN_Msk | SCB_CCR_UNALIGN_TRP_Msk;
+        EccTst_Lld_Fls_EccErrIrqProcess();
+    }
+    else
+    {
+        /* If other fault callback is not installed, software reset for default. */
+        SystemSoftwareReset();
+    }
+    
+}
 
 /*FUNCTION**********************************************************************
  *
@@ -303,6 +319,8 @@ bool EccTst_Lld_Fls_MainFunction(void)
             Fls_Lld_ClearOneBitEccErrFlag();
 #endif
             FlsEcc_ClearTwoBitEccErrFlag();
+            /* Use FLASH_ECC_Fault_Handler to instead of HardFault_Handler */
+            INT_SYS_InstallHandler(HardFault_IRQn, FLASH_ECC_Fault_Handler, NULL);
             FlsEcc_Status.TestStatus = FLSECC_RUNNING;
             /*running the test in order of block index*/
             for(BlockCount = 0; BlockCount<FlsEcc_ConfigPtr->TestBlockNum; ++BlockCount)

@@ -28,7 +28,7 @@
 		[
 			"CMakeLists.txt",
 			"cmake/gcc.cmake",
-			"C:/Users/ytmicro/AppData/Roaming/yt_config_tool/cmake-3.26.4-windows-x86_64/share/cmake-3.26/Modules/CMakeDetermineSystem.cmake",
+			"build/CMakeFiles/3.26.4/CMakeSystem.cmake",
 			"cmake/Toolchain/GCC.cmake",
 			"cmake/configCore.cmake"
 		],
@@ -56,7 +56,7 @@
 			{
 				"command" : 2,
 				"file" : 2,
-				"line" : 148,
+				"line" : 6,
 				"parent" : 3
 			},
 			{
@@ -535,7 +535,7 @@
 				},
 				{
 					"backtrace" : 19,
-					"fragment" : "-O1"
+					"fragment" : "-O0"
 				},
 				{
 					"backtrace" : 19,

@@ -166,7 +166,7 @@
 				},
 				{
 					"backtrace" : 9,
-					"fragment" : "-O1"
+					"fragment" : "-O0"
 				},
 				{
 					"backtrace" : 9,

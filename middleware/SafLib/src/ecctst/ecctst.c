@@ -117,7 +117,7 @@ bool EccTst_MainFunction(void)
     {
 #if defined(ECCTST_ENABLE_FLASH_ECC_TEST)
         /* Execute flash ecc test */
-        // retValue = EccTst_Lld_Fls_MainFunction();
+        retValue = EccTst_Lld_Fls_MainFunction();
 #endif /* #if defined(ECCTST_ENABLE_FLASH_ECC_TEST) */
 
 #if defined(ECCTST_ENABLE_RAM_ECC_TEST)

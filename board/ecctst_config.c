@@ -28,7 +28,7 @@ static const FlsEcc_BlockConfigType FlsEcc_TestBlock[1]=
 
 static const FlsEcc_ConfigType FlsEcc_TestConfig = 
 {
-    .ErrIntcEnable = true,
+    .ErrIntcEnable = false,
     .TestBlockNum = 1,
     .TestBlockPtr = FlsEcc_TestBlock,
 };
@@ -38,9 +38,9 @@ static const RamEcc_ConfigType RamEcc_TestConfig =
     .ErrIntcEnable = false, 
     .InjectAddress = 0x20000000,
     .InjectDataEnable = true,
-    .InjectDataBit = 0,
-    .InjectCheckBitEnable = false,
-    .InjectCheckBit = 0,
+    .InjectDataBit = 1,
+    .InjectCheckBitEnable = true,
+    .InjectCheckBit = 2,
 };
 /**************************Ram ECC Test Configuration********************************************/
 
